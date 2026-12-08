@@ -1,0 +1,259 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+.cei{font-family:var(--font-anthropic-sans);color:var(--color-fg);display:grid;gap:var(--cds-gap-xl)}
+.cei h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:clamp(28px,4vw,42px);line-height:1.08;letter-spacing:-.02em;margin:0;max-width:24ch}
+.cei h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 4px}
+.cei h3{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:0}
+.cei .lede{font-size:17px;line-height:1.55;max-width:70ch;margin:var(--cds-gap-md) 0 0}
+.cei .sub{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin:0 0 var(--cds-gap-md);max-width:80ch;line-height:1.5}
+.cei .prose{max-width:72ch;font-size:15px;line-height:1.6}
+.cei .prose p{margin:0 0 var(--cds-gap-md)}
+.cei .prose li{margin:6px 0}
+.cei .prose ul{margin:0 0 var(--cds-gap-md);padding-left:1.2em}
+.cei .num{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:var(--cds-font-weight-medium)}
+.cei .card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.cei .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:var(--cds-gap-md)}
+.cei .kpi .lab{display:flex;align-items:center;gap:8px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.cei .sw{width:12px;height:12px;border-radius:3px;flex:none;display:inline-block}
+.cei .dash-sw{width:18px;height:0;border-top:2.5px dotted;flex:none}
+.cei .kpi .big{font-family:var(--font-anthropic-serif);font-size:40px;line-height:1.1;margin-top:6px;font-variant-numeric:tabular-nums}
+.cei .kpi .then,.cei .kpi .def{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:2px;line-height:1.4}
+.cei .kpi .def{margin-top:8px}
+.cei .parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17em),1fr));gap:var(--cds-gap-md)}
+.cei .part p{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);line-height:1.5;margin:4px 0 8px}
+.cei .part ul{list-style:none;margin:0;padding:0;font-size:13px}
+.cei .part li{display:flex;justify-content:space-between;gap:12px;padding:4px 0;border-top:1px solid var(--color-border-line)}
+.cei .formula{font-size:16px;line-height:1.7;margin:var(--cds-gap-md) 0 0}
+.cei .tune{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr));gap:var(--cds-gap-md) var(--cds-gap-lg);margin-top:var(--cds-gap-md)}
+.cei .tune label{display:grid;gap:4px;font-size:var(--cds-font-size-caption)}
+.cei .tune .top{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.cei .tune .top span:first-child{display:inline-flex;align-items:center;gap:8px}
+.cei input[type=range]{width:100%;accent-color:var(--color-fg);margin:0;height:28px}
+.cei .row-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:var(--cds-gap-md);align-items:center}
+.cei button{font:inherit;font-size:13px;padding:6px 12px;border:1px solid var(--color-border-line);border-radius:999px;background:var(--color-bg);color:var(--color-fg);cursor:pointer}
+.cei button:hover{border-color:var(--color-fg-muted)}
+.cei .switches{display:grid;gap:10px;margin-top:var(--cds-gap-md);font-size:14px;line-height:1.45;max-width:80ch}
+.cei .switches label{display:flex;gap:10px;align-items:flex-start}
+.cei .switches input{margin-top:3px;flex:none;width:16px;height:16px;accent-color:var(--color-fg)}
+.cei .switches small{display:block;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.cei .note{font-size:var(--cds-font-size-caption);color:var(--color-warn);margin:var(--cds-gap-sm) 0 0}
+.cei .legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:var(--cds-font-size-caption);margin-bottom:8px}
+.cei .legend span{display:inline-flex;align-items:center;gap:6px}
+.cei .fig{position:relative;min-height:320px}
+.cei .fig svg{display:block;width:100%;overflow:visible}
+.cei .fig text{font-size:12px;fill:var(--cds-text-secondary)}
+.cei .fig .lbl{fill:var(--color-fg)}
+.cei .tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:8px;padding:8px 10px;font-size:12px;line-height:1.45;min-width:170px;z-index:5}
+.cei .tip b{display:block;margin-bottom:2px}
+.cei .tip .row{display:flex;justify-content:space-between;gap:12px;font-variant-numeric:tabular-nums}
+.cei .tip .k{display:inline-flex;align-items:center;gap:6px;color:var(--cds-text-secondary)}
+.cei .multi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17em),1fr));gap:var(--cds-gap-md)}
+.cei .multi .fig{min-height:190px}
+.cei .multi p{margin:2px 0 6px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.cei .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22em),1fr));gap:var(--cds-gap-lg)}
+.cei .scroll{overflow:auto}
+.cei .tall{max-height:520px}
+.cei table{border-collapse:collapse;width:100%;font-size:13px}
+.cei th,.cei td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.cei th{font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);position:sticky;top:0;background:var(--color-panel)}
+.cei td.n,.cei th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cei .controls{display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm);margin-bottom:var(--cds-gap-md)}
+.cei input[type=search]{font:inherit;font-size:16px;padding:6px 10px;border:1px solid var(--color-border-line);border-radius:8px;background:var(--color-bg);color:var(--color-fg);min-width:min(100%,16em)}
+.cei details{font-size:15px;line-height:1.55;max-width:80ch}
+.cei summary{cursor:pointer;font-weight:var(--cds-font-weight-medium)}
+.cei details li{margin:6px 0}
+@media (max-width:600px){.cei .hide-sm{display:none}}
+</style>
+
+<div class="cei">
+  <header id="top">
+    <h1>Ministers still have degrees. Fewer have done anything else.</h1>
+    <p class="lede" data-read lang="en">
+      In 1950, <span class="num" data-draw="l0_pct_degree_only" data-source="yearly" data-field="pct_degree_only" data-where="year=1950">—</span>
+      of India's Cabinet ministers held a degree and had no profession outside politics. In 2026 it is
+      <span class="num" data-draw="l_pct_degree_only" data-source="yearly" data-field="pct_degree_only" data-where="year=2026">—</span>.
+      The level of their degrees has not fallen (<span class="num" data-draw="l0_degree" data-source="yearly" data-field="degree" data-where="year=1950">—</span>
+      then, <span class="num" data-draw="l_degree" data-source="yearly" data-field="degree" data-where="year=2026">—</span> now, out of 100).
+      The career behind the degree has: from <span class="num" data-draw="l0_career" data-source="yearly" data-field="career" data-where="year=1950">—</span>
+      to <span class="num" data-draw="l_career" data-source="yearly" data-field="career" data-where="year=2026">—</span>.
+    </p>
+  </header>
+
+  <section class="card" id="definition">
+    <h2>What the Preparation Index measures</h2>
+    <div class="prose" data-read lang="en">
+      <p>The index describes what a minister brought to office from <b>outside politics</b>: how far they studied, how far that
+      degree can be relied on, and what work they did with it. It covers the 382 people who held Cabinet rank from 1947 to 2026.
+      It does not measure how good a minister anyone was.</p>
+    </div>
+    <div class="parts">
+      <div class="part" id="part-a"><h3><i class="sw" data-sw="1"></i> Degree level</h3>
+        <p>The highest qualification actually earned. Honorary degrees never count.</p>
+        <ul data-draw="ladder_a"></ul></div>
+      <div class="part" id="part-q"><h3><i class="sw" data-sw="2"></i> Degree credibility</h3>
+        <p>How far the degree can be relied on as evidence of study. Scored only for people who hold a degree. Starts from where it was earned, then deductions.</p>
+        <ul data-draw="ladder_q"></ul></div>
+      <div class="part" id="part-t"><h3><i class="sw" data-sw="3"></i> Career</h3>
+        <p>The depth of a profession before or outside politics, plus a bonus for serious scholarly writing (capped at 100).</p>
+        <ul data-draw="ladder_t"></ul></div>
+    </div>
+    <p class="formula" id="formula" data-read lang="en"><b>Index</b> =
+      <span class="num" data-draw="w_a">—</span> × degree level +
+      <span class="num" data-draw="w_q">—</span> × degree credibility +
+      <span class="num" data-draw="w_t">—</span> × career.
+      <b>Gap</b> = degree level − career.</p>
+    <p class="sub">A minister with no degree has no credibility score, so their index uses the other two parts, with those weights scaled up to total 100%.
+      A Cabinet's score is the plain average of its ministers. 22 people have no index because their degree or career could not be established.</p>
+  </section>
+
+  <section class="card" id="weights">
+    <h2>Set your own weights</h2>
+    <p class="sub">The weights are a judgement, not a fact. Move the sliders and every number and chart on this page recalculates. The three always total 100%.</p>
+    <div class="tune">
+      <label><span class="top"><span><i class="sw" data-sw="1"></i>Degree level</span><span class="num" data-draw="w_a">—</span></span>
+        <input type="range" min="0" max="100" step="5" value="35" data-weight="wA" aria-label="Weight on degree level"></label>
+      <label><span class="top"><span><i class="sw" data-sw="2"></i>Degree credibility</span><span class="num" data-draw="w_q">—</span></span>
+        <input type="range" min="0" max="100" step="5" value="25" data-weight="wQ" aria-label="Weight on degree credibility"></label>
+      <label><span class="top"><span><i class="sw" data-sw="3"></i>Career</span><span class="num" data-draw="w_t">—</span></span>
+        <input type="range" min="0" max="100" step="5" value="40" data-weight="wT" aria-label="Weight on career"></label>
+    </div>
+    <div class="row-btns">
+      <button type="button" data-preset="baseline">Baseline 35 / 25 / 40</button>
+      <button type="button" data-preset="equal">Equal</button>
+      <button type="button" data-preset="degree">Degree-heavy 50 / 30 / 20</button>
+      <button type="button" data-preset="career">Career-heavy 20 / 20 / 60</button>
+      <button type="button" data-preset="degreeonly">Degree level only</button>
+      <button type="button" data-preset="careeronly">Career only</button>
+      <button type="button" data-reset data-when-changed hidden>Reset everything</button>
+    </div>
+    <p class="note" data-when-zero hidden>All three weights are at zero, so there is no index to show. Raise at least one.</p>
+    <div class="switches">
+      <label><input type="checkbox" data-switch="oldUniv" checked>
+        <span>Count India's old universities as premier for degrees earned before 1960
+        <small>Allahabad, Calcutta, Banaras, Aligarh and Bombay were the country's leading universities then. 36 ministers are rated premier only by this rule, and none who graduated later can be, so it builds some of the fall in credibility into the score. Untick to rate them as regular colleges.</small></span></label>
+      <label><input type="checkbox" data-switch="polCareer">
+        <span>Count a life in politics or the freedom movement as a modest career
+        <small>By default, full-time politics scores zero on career, because the index is about life outside politics. Tick to score it 35, the same as a few years in a profession.</small></span></label>
+    </div>
+  </section>
+
+  <section class="kpis" id="kpis" aria-label="The Cabinet in 2026 against 1950">
+    <div class="kpi card" id="kpi-index"><div class="lab"><i class="sw" data-sw="0"></i>Preparation Index</div>
+      <div class="big" data-draw="k_index" data-source="yearly" data-field="index" data-where="year=2026">—</div>
+      <div class="then">1950: <span data-draw="k0_index" data-source="yearly" data-field="index" data-where="year=1950">—</span></div>
+      <div class="def">Cabinet in office on 1 July 2026, at the weights above.</div></div>
+    <div class="kpi card" id="kpi-a"><div class="lab"><i class="sw" data-sw="1"></i>Degree level</div>
+      <div class="big" data-draw="k_degree" data-source="yearly" data-field="degree" data-where="year=2026">—</div>
+      <div class="then">1950: <span data-draw="k0_degree" data-source="yearly" data-field="degree" data-where="year=1950">—</span></div></div>
+    <div class="kpi card" id="kpi-q"><div class="lab"><i class="sw" data-sw="2"></i>Degree credibility</div>
+      <div class="big" data-draw="k_credibility" data-source="yearly" data-field="credibility" data-where="year=2026">—</div>
+      <div class="then">1950: <span data-draw="k0_credibility" data-source="yearly" data-field="credibility" data-where="year=1950">—</span></div></div>
+    <div class="kpi card" id="kpi-t"><div class="lab"><i class="sw" data-sw="3"></i>Career</div>
+      <div class="big" data-draw="k_career" data-source="yearly" data-field="career" data-where="year=2026">—</div>
+      <div class="then">1950: <span data-draw="k0_career" data-source="yearly" data-field="career" data-where="year=1950">—</span></div></div>
+    <div class="kpi card" id="kpi-gap"><div class="lab">Gap (degree level − career)</div>
+      <div class="big" data-draw="k_gap" data-source="yearly" data-field="gap" data-where="year=2026">—</div>
+      <div class="then">1950: <span data-draw="k0_gap" data-source="yearly" data-field="gap" data-where="year=1950">—</span></div></div>
+  </section>
+
+  <section class="card" id="trend-card">
+    <h2>The index and its three parts, 1948–2026</h2>
+    <p class="sub">Average for the Cabinet-rank ministers in office on 1 July each year. Dashed grey lines mark changes of era. The dotted line is a straight-line fit of the index: <span class="num" data-draw="slope" data-source="trend" data-field="slope_per_decade" data-row="0">—</span> points per decade.</p>
+    <div class="legend" aria-hidden="true">
+      <span><i class="sw" data-sw="0"></i>Index</span><span><i class="dash-sw" data-sw-dash="0"></i>Index trend</span><span><i class="sw" data-sw="1"></i>Degree level</span>
+      <span><i class="sw" data-sw="2"></i>Degree credibility</span><span><i class="sw" data-sw="3"></i>Career</span>
+    </div>
+    <div class="fig" id="trend" data-draw="trend" data-source="yearly trend"></div>
+  </section>
+
+  <section class="card" id="gap-card">
+    <h2>The gap: a degree with nothing built on it</h2>
+    <div class="two">
+      <div class="prose" data-read lang="en">
+        <h3>What it means</h3>
+        <p>The gap is degree level minus career, in points. Near zero, a Cabinet's degrees are matched by work its members did outside politics:
+        the law graduate ran a practice, the economist worked as one. A wide gap means the degree is the last thing on the record before politics.</p>
+        <p>The count behind the number is easier to read. Each minister falls in one of four groups, shown in the first chart.
+        The second group, a degree and no career, is the gap in its plainest form. It does not depend on any weights.</p>
+        <h3>What it does not mean</h3>
+        <p>It does not show that these ministers govern worse; nothing here measures results in office. Part of the rise also reflects wider access:
+        politics opened to people who never had a route into the old professions, and a life in politics is real work that this index scores as zero unless you tick the switch above.</p>
+      </div>
+      <div class="prose" data-read lang="en">
+        <h3>Why it could matter</h3>
+        <p>These are consequences that research on political selection points to. The data on this page show the gap; they do not test these effects.</p>
+        <ul>
+          <li><b>The degree stops telling voters anything.</b> Four in five ministers have always had one, so it cannot tell them apart. A credential informs only when it is backed by something harder to acquire (Spence 1973).</li>
+          <li><b>Rules that screen on degrees screen on the weaker signal.</b> Haryana's 2015 law, upheld by the Supreme Court in <i>Rajbala v. State of Haryana</i>, bars people without set schooling from panchayat elections. Studies that looked for a payoff from leaders' degrees mostly did not find one: across several countries, college-educated leaders did no better (Carnes and Lupu 2016); in India, graduate MLAs improved schooling outcomes only in already better-off states (Lahoti and Sahoo 2020).</li>
+          <li><b>No career to return to means dependence on the party.</b> Weber's 1919 distinction is between living for politics and living off it. A minister with no outside livelihood has more to lose by dissenting, and India's anti-defection law (Tenth Schedule, 1985) already lets a party unseat a legislator who defies its whip.</li>
+          <li><b>Less first-hand expertise at the Cabinet table.</b> A minister who never practised a profession has to take technical judgement from officials on trust.</li>
+        </ul>
+      </div>
+    </div>
+    <h3 id="split-h">Every government's Cabinet, split four ways</h3>
+    <p class="sub">Share of Cabinet ministers in each group. The figure on the right is the second group: a degree and no career outside politics.</p>
+    <div class="legend" aria-hidden="true"><span><i class="sw" data-gsw="0"></i>Degree and a career</span><span><i class="sw" data-gsw="1"></i>Degree, no career</span><span><i class="sw" data-gsw="2"></i>Career, no degree</span><span><i class="sw" data-gsw="3"></i>Neither</span></div>
+    <div class="fig" id="split" data-draw="split" data-source="govs"></div>
+    <h3 id="dumbbell-h" style="margin-top:var(--cds-gap-lg)">The same gap in points</h3>
+    <p class="sub">Each government's average degree level against its average career score. The figure on the right is the gap.</p>
+    <div class="legend" aria-hidden="true"><span><i class="sw" data-sw="1"></i>Degree level</span><span><i class="sw" data-sw="3"></i>Career</span></div>
+    <div class="fig" id="dumbbell" data-draw="dumbbell" data-source="govs"></div>
+  </section>
+
+  <section id="signals">
+    <h2>What moved</h2>
+    <p class="sub">Share of each government's Cabinet ministers, by the year the government took office.</p>
+    <div class="multi">
+      <div class="card" id="m-t1"><h3>Degree from a premier institution</h3><p>Oxbridge, LSE, Ivy League, IITs, IIMs, St Stephen's and similar. Follows the pre-1960 switch above.</p>
+        <div class="fig" data-draw="m_t1" data-source="govs"></div></div>
+      <div class="card" id="m-pol"><h3>No profession outside politics</h3><p>Student or party politics, or the freedom movement, straight into public life.</p>
+        <div class="fig" data-draw="m_pol" data-source="govs"></div></div>
+      <div class="card" id="m-sub"><h3>Substantial or distinguished career</h3><p>Years of senior practice, academia, civil service, medicine or similar.</p>
+        <div class="fig" data-draw="m_sub" data-source="govs"></div></div>
+      <div class="card" id="m-int"><h3>Credential flagged</h3><p>Declarations that disagree, disputed degrees, or claims found false. Affidavits only began in 2003, so earlier problems could not be seen.</p>
+        <div class="fig" data-draw="m_int" data-source="govs"></div></div>
+    </div>
+  </section>
+
+  <section class="card" id="era-card">
+    <h2>By the era in which ministers first entered the Cabinet</h2>
+    <p class="sub">Each person is counted once, in the era they first reached Cabinet rank. "Your weights" follows the sliders; "Baseline" stays at 35 / 25 / 40 with the switches as published, for comparison.</p>
+    <div class="scroll">
+      <table id="eras" data-source="era_table" data-row-key="era">
+        <thead><tr><th data-field="era">Era of entry</th><th class="n" data-field="people">People</th><th class="n" data-field="index">Index, your weights</th><th class="n" data-field="index_baseline">Index, baseline</th><th class="n" data-field="degree">Degree level</th><th class="n" data-field="credibility">Credibility</th><th class="n" data-field="career">Career</th><th class="n" data-field="pct_degree_only">Degree, no career</th></tr></thead>
+        <tbody data-draw="eras"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card" id="people-card">
+    <h2>Every minister, scored</h2>
+    <p class="sub">382 people who held Cabinet rank, 1947–2026. The index column follows the sliders. Hover a name for the governments served in, and a record for the detail behind it.</p>
+    <div class="controls">
+      <input type="search" id="people-q" placeholder="Search a name, career or government" aria-label="Search ministers">
+      <select class="dash-select" id="people-sort" aria-label="Sort">
+        <option value="desc">Index, high to low</option><option value="asc">Index, low to high</option><option value="gap">Largest gap</option><option value="name">Name</option>
+      </select>
+    </div>
+    <div class="scroll tall">
+      <table id="people">
+        <thead><tr><th>Minister</th><th>Highest degree</th><th class="hide-sm">Institution</th><th class="hide-sm">Career outside politics</th><th>Record</th><th class="n hide-sm">Degree</th><th class="n hide-sm">Cred.</th><th class="n hide-sm">Career</th><th class="n">Gap</th><th class="n">Index</th></tr></thead>
+        <tbody data-draw="people" data-source="people scored"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <details id="method">
+    <summary>Limits, sources and references</summary>
+    <ul>
+      <li><b>The scores on each ladder are conventions.</b> Nothing proves a postgraduate degree is worth 90 and a graduate one 75. The four-way split above avoids the ladders entirely and tells the same story.</li>
+      <li><b>The premier-institution list favours old and foreign elite universities.</b> Part of the fall in credibility is wider access to politics, which is not a loss of ability.</li>
+      <li><b>Recent ministers are held to a stricter record.</b> Since 2004 sworn election affidavits have replaced self-written biographies, so recent degrees look weaker than earlier ones would have under the same scrutiny.</li>
+      <li><b>Career depth is a coder's judgement</b> between none, modest, substantial and distinguished, made from parliament biographies, affidavits and Wikipedia. About one coding in ten is low-confidence, mostly before 1991.</li>
+      <li><b>Sources.</b> Lok Sabha and Rajya Sabha member biographies, election affidavits (MyNeta), official profiles and Wikipedia; each person's source is in the dataset.</li>
+      <li><b>References.</b> Spence, "Job Market Signaling", Quarterly Journal of Economics, 1973. Carnes and Lupu, "What Good Is a College Degree? Education and Leader Quality Reconsidered", Journal of Politics, 2016. Lahoti and Sahoo, "Are educated leaders good for education? Evidence from India", Journal of Economic Behavior &amp; Organization, 2020. Weber, "Politics as a Vocation", 1919. <i>Rajbala v. State of Haryana</i>, Supreme Court of India, 10 December 2015.</li>
+    </ul>
+  </details>
+</div>
+<script src="app.js"></script>

@@ -1,0 +1,40 @@
+unscripted turns tied to a cabinet stint (PM stints dropped): 6894; ministers 308
+
+[strict match = career only; all stints] matched turns 1466 of 6894, ministers with a matched stint 70
+  m                    matched minus unmatched +0.024 [-0.013, +0.063]  within-person +0.03 (n=22 ministers)
+  answers_the_point    matched minus unmatched +0.033 [-0.012, +0.078]  within-person +0.05 (n=22 ministers)
+  gives_reasons        matched minus unmatched +0.032 [-0.013, +0.081]  within-person -0.02 (n=22 ministers)
+  uses_evidence        matched minus unmatched +0.001 [-0.063, +0.066]  within-person +0.08 (n=22 ministers)
+  engages_other_side   matched minus unmatched +0.041 [-0.010, +0.098]  within-person +0.04 (n=22 ministers)
+  specific_policy      matched minus unmatched -0.005 [-0.063, +0.050]  within-person -0.03 (n=22 ministers)
+  command_of_subject   matched minus unmatched +0.041 [-0.008, +0.091]  within-person +0.07 (n=22 ministers)
+
+[strict match = career only; single-domain stints] matched turns 281 of 2249, ministers with a matched stint 22
+  m                    matched minus unmatched +0.060 [-0.025, +0.143]  within-person +0.09 (n=5 ministers)
+  answers_the_point    matched minus unmatched +0.084 [+0.003, +0.166]  within-person +0.04 (n=5 ministers)
+  gives_reasons        matched minus unmatched +0.058 [-0.049, +0.168]  within-person -0.06 (n=5 ministers)
+  uses_evidence        matched minus unmatched +0.003 [-0.130, +0.135]  within-person +0.12 (n=5 ministers)
+  engages_other_side   matched minus unmatched +0.097 [-0.012, +0.207]  within-person +0.17 (n=5 ministers)
+  specific_policy      matched minus unmatched +0.036 [-0.075, +0.136]  within-person +0.12 (n=5 ministers)
+  command_of_subject   matched minus unmatched +0.080 [-0.031, +0.183]  within-person +0.14 (n=5 ministers)
+
+[broad match = career, career detail or degree field; all stints] matched turns 2207 of 6894, ministers with a matched stint 92
+  m                    matched minus unmatched +0.026 [-0.008, +0.058]  within-person +0.04 (n=27 ministers)
+  answers_the_point    matched minus unmatched +0.018 [-0.020, +0.057]  within-person +0.04 (n=27 ministers)
+  gives_reasons        matched minus unmatched +0.045 [+0.004, +0.085]  within-person -0.00 (n=27 ministers)
+  uses_evidence        matched minus unmatched +0.014 [-0.044, +0.074]  within-person +0.04 (n=27 ministers)
+  engages_other_side   matched minus unmatched +0.044 [+0.002, +0.090]  within-person +0.10 (n=27 ministers)
+  specific_policy      matched minus unmatched +0.003 [-0.053, +0.054]  within-person -0.00 (n=27 ministers)
+  command_of_subject   matched minus unmatched +0.030 [-0.011, +0.072]  within-person +0.07 (n=27 ministers)
+
+[broad match = career, career detail or degree field; single-domain stints] matched turns 407 of 2249, ministers with a matched stint 30
+  m                    matched minus unmatched +0.048 [-0.022, +0.116]  within-person +0.07 (n=7 ministers)
+  answers_the_point    matched minus unmatched +0.076 [+0.009, +0.142]  within-person +0.04 (n=7 ministers)
+  gives_reasons        matched minus unmatched +0.070 [-0.014, +0.156]  within-person -0.07 (n=7 ministers)
+  uses_evidence        matched minus unmatched -0.030 [-0.136, +0.085]  within-person +0.09 (n=7 ministers)
+  engages_other_side   matched minus unmatched +0.093 [+0.002, +0.179]  within-person +0.14 (n=7 ministers)
+  specific_policy      matched minus unmatched +0.032 [-0.051, +0.112]  within-person +0.17 (n=7 ministers)
+  command_of_subject   matched minus unmatched +0.045 [-0.050, +0.138]  within-person +0.06 (n=7 ministers)
+
+Matched turns by portfolio domain (broad, all stints):
+  industry 577, finance 571, law 483, infrastructure 136, agriculture 136, media_culture 126, education 122, health 113, labour 87, external 73, energy 68, science 43, defence 40, home 34

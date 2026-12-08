@@ -1,0 +1,289 @@
+person_id,name,turns,adjusted_score,A_degree,Q_credibility,T_career,index,highest_level,group,lok_sabha_turns,rajya_sabha_turns
+P133,Jairam Ramesh,16,0.393,90,100,85,90.5,Postgraduate,Degree and career,7,9
+P272,R. K. Singh,20,0.377,75,100,100,91.2,Graduate,Degree and career,6,14
+P106,H. C. Dasappa,9,0.35,75,,70,72.3,Graduate,Degree and career,5,4
+P322,Shanta Kumar,34,0.343,75,60,7,44.0,Graduate,Degree only,18,16
+P078,Damodaram Sanjivayya,25,0.335,75,60,7,44.0,Graduate,Degree only,15,10
+P190,Madan Lal Khurana,5,0.33,90,60,35,60.5,Postgraduate,Degree and career,3,2
+P067,C. R. Patil,16,0.329,25,,35,30.3,Secondary,Career only,8,8
+P248,P. M. Sayeed,4,0.315,75,60,0,41.2,Graduate,Degree only,0,4
+P254,Panampilly Govinda Menon,27,0.277,75,60,70,69.2,Graduate,Degree and career,13,14
+P343,Sukhdev Singh Dhindsa,9,0.272,75,60,0,41.2,Graduate,Degree only,0,9
+P241,Nilamani Routray,5,0.271,75,100,35,65.2,Graduate,Degree and career,4,1
+P084,Dinesh Goswami,10,0.265,90,,70,79.3,Postgraduate,Degree and career,6,4
+P059,C. D. Deshmukh,35,0.259,75,100,100,91.2,Graduate,Degree and career,17,18
+P071,Charan Singh,9,0.257,90,60,50,66.5,Postgraduate,Degree and career,3,6
+P101,Gopal Swarup Pathak,8,0.254,90,100,100,96.5,Postgraduate,Degree and career,4,4
+P209,Marri Chenna Reddy,4,0.253,75,60,35,55.2,Graduate,Degree and career,3,1
+P340,Sriprakash Jaiswal,4,0.251,40,,,,Higher secondary,,4,0
+P217,Mohsina Kidwai,15,0.246,40,,0,18.7,Higher secondary,Neither,12,3
+P296,Rangarajan Kumaramangalam,4,0.245,75,60,35,55.2,Graduate,Degree and career,0,4
+P153,K. V. Raghunatha Reddy,9,0.232,,,,,Unknown,,3,6
+P231,N. K. P. Salve,21,0.227,75,,70,72.3,Graduate,Degree and career,11,10
+P323,Shanti Bhushan,17,0.222,75,100,100,91.2,Graduate,Degree and career,7,10
+P205,Manohar Parrikar,19,0.221,75,100,35,65.2,Graduate,Degree and career,11,8
+P139,Janeshwar Mishra,8,0.214,75,100,0,51.2,Graduate,Degree only,8,0
+P018,Anurag Thakur,19,0.213,75,60,0,41.2,Graduate,Degree only,11,8
+P363,V. K. R. V. Rao,27,0.213,100,100,100,100.0,Doctorate,Degree and career,13,14
+P243,Nitin Gadkari,80,0.207,75,40,70,64.2,Graduate,Degree and career,46,34
+P024,Arun Jaitley,52,0.205,75,100,100,91.2,Graduate,Degree and career,26,26
+P072,Charu Chandra Biswas,26,0.203,90,100,100,96.5,Postgraduate,Degree and career,14,12
+P223,Mukul Roy,4,0.202,90,5,0,32.8,Postgraduate,Degree only,2,2
+P252,P. Upendra,8,0.201,90,60,70,74.5,Postgraduate,Degree and career,3,5
+P043,Bansi Lal,14,0.2,75,60,35,55.2,Graduate,Degree and career,11,3
+P111,H. R. Gokhale,43,0.198,75,,100,88.3,Graduate,Degree and career,20,23
+P341,Subodh Kant Sahay,11,0.196,75,60,0,41.2,Graduate,Degree only,9,2
+P287,Ram Naik,34,0.194,75,60,35,55.2,Graduate,Degree and career,19,15
+P026,Arun Shourie,22,0.193,100,100,100,100.0,Doctorate,Degree and career,13,9
+P081,Devendra Prasad Yadav,9,0.189,75,60,0,41.2,Graduate,Degree only,6,3
+P054,Birender Singh,26,0.18,75,60,0,41.2,Graduate,Degree only,15,11
+P278,Raj Bahadur,42,0.175,90,,0,42.0,Postgraduate,Degree only,19,23
+P367,Vasant Sathe,61,0.166,75,60,42,58.0,Graduate,Degree and career,32,29
+P354,T. A. Pai,38,0.166,75,100,100,91.2,Graduate,Degree and career,19,19
+P052,Bindeshwari Dubey,8,0.165,55,,70,63.0,Undergraduate (incomplete),Career only,8,0
+P160,Kapil Sibal,50,0.164,90,100,100,96.5,Postgraduate,Degree and career,16,34
+P369,Vazhappady K. Ramamurthy,7,0.159,75,60,35,55.2,Graduate,Degree and career,0,7
+P235,Narendra Singh Tomar,45,0.159,75,60,0,41.2,Graduate,Degree only,19,26
+P246,P. A. Sangma,7,0.157,90,60,35,60.5,Postgraduate,Degree and career,3,4
+P129,Jagannath Mishra,6,0.156,100,60,77,80.8,Doctorate,Degree and career,6,0
+P044,Beni Prasad Verma,4,0.155,75,40,0,36.2,Graduate,Degree only,1,3
+P169,Khandubhai Desai,17,0.155,75,60,70,69.2,Graduate,Degree and career,11,6
+P208,Manubhai Shah,7,0.154,,,,,Unknown,,3,4
+P051,Biju Patnaik,18,0.153,55,,70,63.0,Undergraduate (incomplete),Career only,7,11
+P092,G. K. Vasan,17,0.15,75,60,0,41.2,Graduate,Degree only,11,6
+P329,Sis Ram Ola,4,0.149,25,,35,30.3,Secondary,Career only,0,4
+P251,P. Subbarayan,17,0.149,75,100,35,65.2,Graduate,Degree and career,12,5
+P350,Sushma Swaraj,52,0.148,75,60,35,55.2,Graduate,Degree and career,29,23
+P195,Mahavir Tyagi,12,0.147,0,,35,18.7,Below secondary,Career only,6,6
+P247,P. Chidambaram,69,0.146,90,100,100,96.5,Postgraduate,Degree and career,24,45
+P047,Bhishma Narain Singh,10,0.146,75,100,0,51.2,Graduate,Degree only,4,6
+P074,Chidambaram Subramaniam,66,0.146,75,100,35,65.2,Graduate,Degree and career,29,37
+P226,Murasoli Maran,40,0.139,90,60,77,77.3,Postgraduate,Degree and career,19,21
+P123,Humayun Kabir,25,0.137,90,100,100,96.5,Postgraduate,Degree and career,14,11
+P146,K. C. Pant,33,0.134,90,60,0,46.5,Postgraduate,Degree only,16,17
+P007,Ajit Prasad Jain,31,0.133,90,60,35,60.5,Postgraduate,Degree and career,13,18
+P181,Lalit Narayan Mishra,16,0.132,90,60,0,46.5,Postgraduate,Degree only,8,8
+P201,Mani Shankar Aiyar,14,0.131,75,100,77,82.0,Graduate,Degree and career,0,14
+P275,Radha Mohan Singh,37,0.129,75,60,0,41.2,Graduate,Degree only,23,14
+P372,Veerendra Patil,43,0.126,75,60,0,41.2,Graduate,Degree only,21,22
+P277,Raghuvansh Prasad Singh,13,0.124,100,40,70,73.0,Doctorate,Degree and career,0,13
+P197,Makhan Lal Fotedar,33,0.119,75,100,35,65.2,Graduate,Degree and career,15,18
+P063,C. M. Poonacha,21,0.119,55,,0,25.7,Undergraduate (incomplete),Neither,11,10
+P242,Nirmala Sitharaman,54,0.119,90,100,70,84.5,Postgraduate,Degree and career,25,29
+P155,Kalraj Mishra,7,0.114,90,60,0,46.5,Postgraduate,Degree only,6,1
+P163,Kashiram Rana,35,0.114,75,60,35,55.2,Graduate,Degree and career,16,19
+P004,A. Raja,31,0.114,75,60,35,55.2,Graduate,Degree and career,5,26
+P250,P. Shiv Shankar,44,0.113,75,60,100,81.2,Graduate,Degree and career,25,19
+P302,S. R. Bommai,12,0.112,75,60,35,55.2,Graduate,Degree and career,5,7
+P011,Amrit Kaur,29,0.112,55,,70,63.0,Undergraduate (incomplete),Career only,14,15
+P053,Rao Birendra Singh,12,0.109,75,100,35,65.2,Graduate,Degree and career,6,6
+P131,Jagmohan,23,0.107,90,60,100,86.5,Postgraduate,Degree and career,1,22
+P262,Prakash Chandra Sethi,37,0.106,,,,,Unknown,,19,18
+P263,Prakash Javadekar,40,0.105,75,60,35,55.2,Graduate,Degree and career,22,18
+P288,Ram Niwas Mirdha,13,0.103,90,100,0,56.5,Postgraduate,Degree only,8,5
+P006,Ajay Maken,5,0.102,90,40,0,41.5,Postgraduate,Degree only,0,5
+P002,A. K. Antony,49,0.1,75,60,0,41.2,Graduate,Degree only,20,29
+P179,Lal Bahadur Shastri,44,0.097,75,60,0,41.2,Graduate,Degree only,44,0
+P161,Karan Singh,65,0.092,100,40,15,51.0,Doctorate,Degree only,35,30
+P290,Ram Vilas Paswan,88,0.092,90,60,0,46.5,Postgraduate,Degree only,42,46
+P015,Ananth Kumar,51,0.091,75,60,0,41.2,Graduate,Degree only,26,25
+P098,Ghulam Nabi Azad,60,0.089,90,60,0,46.5,Postgraduate,Degree only,32,28
+P008,Ajit Singh,40,0.086,90,100,70,84.5,Postgraduate,Degree and career,22,18
+P320,Shankarrao Chavan,28,0.084,75,60,35,55.2,Graduate,Degree and career,27,1
+P151,K. P. Unnikrishnan,10,0.083,75,60,35,55.2,Graduate,Degree and career,5,5
+P380,Yashwant Sinha,52,0.08,90,60,70,74.5,Postgraduate,Degree and career,25,27
+P012,Anand Sharma,30,0.076,75,60,0,41.2,Graduate,Degree only,16,14
+P149,K. Karunakaran,5,0.074,40,,0,18.7,Higher secondary,Neither,5,0
+P030,Ashwani Kumar,13,0.074,90,100,100,96.5,Postgraduate,Degree and career,6,7
+P064,C. M. Stephen,21,0.073,75,60,35,55.2,Graduate,Degree and career,11,10
+P093,G. Kishan Reddy,17,0.072,40,,0,18.7,Higher secondary,Neither,14,3
+P029,Ashoke Kumar Sen,37,0.071,90,100,100,96.5,Postgraduate,Degree and career,24,13
+P114,Hardeep Singh Puri,38,0.07,90,100,100,96.5,Postgraduate,Degree and career,15,23
+P326,Shatrughan Sinha,9,0.066,75,40,100,76.2,Graduate,Degree and career,5,4
+P080,Dayanidhi Maran,22,0.066,75,100,35,65.2,Graduate,Degree and career,11,11
+P266,Pranab Mukherjee,100,0.064,90,100,77,87.3,Postgraduate,Degree and career,43,57
+P193,Madhu Dandavate,35,0.064,90,100,70,84.5,Postgraduate,Degree and career,19,16
+P062,C. M. Ibrahim,12,0.062,55,,0,25.7,Undergraduate (incomplete),Neither,8,4
+P321,Shankersinh Vaghela,10,0.062,90,60,0,46.5,Postgraduate,Degree only,0,10
+P034,B. C. Khanduri,7,0.06,90,60,100,86.5,Postgraduate,Degree and career,4,3
+P383,Ziaur Rahman Ansari,14,0.06,75,60,0,41.2,Graduate,Degree only,7,7
+P276,Rafi Ahmed Kidwai,16,0.057,75,100,0,51.2,Graduate,Degree only,10,6
+P150,K. L. Shrimali,9,0.057,100,100,77,90.8,Doctorate,Degree and career,4,5
+P292,R. Venkataraman,36,0.055,90,100,70,84.5,Postgraduate,Degree and career,18,18
+P240,Neelam Sanjiva Reddy,16,0.055,55,,0,25.7,Undergraduate (incomplete),Neither,5,11
+P174,Kodardas Kalidas Shah,23,0.055,,,35,,Unknown,,11,12
+P202,Manmohan Singh,68,0.05,100,100,100,100.0,Doctorate,Degree and career,30,38
+P265,Pramod Mahajan,27,0.048,90,60,35,60.5,Postgraduate,Degree and career,14,13
+P128,Jagannath Kaushal,13,0.048,75,60,100,81.2,Graduate,Degree and career,3,10
+P196,Mahendra Nath Pandey,4,0.048,100,60,0,50.0,Doctorate,Degree only,0,4
+P374,Vidya Charan Shukla,24,0.047,75,60,35,55.2,Graduate,Degree and career,12,12
+P291,Ramakrishna Hegde,8,0.046,90,60,35,60.5,Postgraduate,Degree and career,2,6
+P244,Nitish Kumar,52,0.046,75,60,35,55.2,Graduate,Degree and career,24,28
+P298,Ravindra Varma,22,0.045,55,,7,29.4,Undergraduate (incomplete),Neither,11,11
+P324,Sharad Pawar,58,0.045,55,,0,25.7,Undergraduate (incomplete),Neither,24,34
+P375,Vikram Verma,13,0.044,90,60,35,60.5,Postgraduate,Degree and career,8,5
+P319,Shankar Dayal Sharma,9,0.044,100,100,42,76.8,Doctorate,Degree and career,0,9
+P075,Chirag Paswan,9,0.043,55,,35,44.3,Undergraduate (incomplete),Career only,3,6
+P096,Gajendra Singh Shekhawat,26,0.043,90,60,0,46.5,Postgraduate,Degree only,2,24
+P273,R. L. Jalappa,13,0.041,75,60,0,41.2,Graduate,Degree only,8,5
+P376,Vilasrao Deshmukh,13,0.04,75,100,35,65.2,Graduate,Degree and career,4,9
+P347,Suresh Prabhu,57,0.038,75,60,70,69.2,Graduate,Degree and career,34,23
+P192,Madhavrao Scindia,14,0.037,,,0,,Unknown,,10,4
+P357,Thawar Chand Gehlot,42,0.037,75,60,35,55.2,Graduate,Degree and career,26,16
+P119,Hemwati Nandan Bahuguna,18,0.036,75,100,0,51.2,Graduate,Degree only,9,9
+P229,N. D. Tiwari,56,0.035,90,100,0,56.5,Postgraduate,Degree only,28,28
+P016,Anbumani Ramadoss,17,0.031,75,60,35,55.2,Graduate,Degree and career,0,17
+P239,Naveen Patnaik,9,0.03,75,60,77,72.0,Graduate,Degree and career,3,6
+P046,Bhajan Lal,11,0.028,40,,35,37.3,Higher secondary,Career only,11,0
+P073,Chaturanan Mishra,9,0.027,25,,70,49.0,Secondary,Career only,5,4
+P362,V. K. Krishna Menon,39,0.026,90,100,77,87.3,Postgraduate,Degree and career,22,17
+P268,Prem Chand Gupta,4,0.025,75,60,70,69.2,Graduate,Degree and career,0,4
+P164,Kasu Brahmananda Reddy,16,0.025,75,100,70,79.2,Graduate,Degree and career,10,6
+P154,Kailash Nath Katju,34,0.023,100,100,100,100.0,Doctorate,Degree and career,15,19
+P148,K. Chengalaraya Reddy,64,0.021,75,60,35,55.2,Graduate,Degree and career,41,23
+P021,Arjun Charan Sethi,27,0.017,90,60,,,Postgraduate,,14,13
+P348,Surjit Singh Barnala,30,0.017,75,60,35,55.2,Graduate,Degree and career,15,15
+P138,Janaki Ballabh Patnaik,6,0.015,90,100,77,87.3,Postgraduate,Degree and career,4,2
+P105,Gurdial Singh Dhillon,19,0.015,75,60,35,55.2,Graduate,Degree and career,9,10
+P206,Mansukh Mandaviya,35,0.014,100,40,0,45.0,Doctorate,Degree only,13,22
+P299,S. Jaishankar,32,0.012,100,100,100,100.0,Doctorate,Degree and career,12,20
+P144,Jual Oram,31,0.008,40,,35,37.3,Higher secondary,Career only,15,16
+P270,Purushottam Kaushik,16,0.008,,,35,,Unknown,,10,6
+P184,M. C. Chagla,32,0.007,75,100,100,91.2,Graduate,Degree and career,17,15
+P228,Murli Manohar Joshi,46,-0.001,100,100,77,90.8,Doctorate,Degree and career,23,23
+P370,Ved Prakash Goyal,5,-0.001,75,100,35,65.2,Graduate,Degree and career,3,2
+P135,Jaisukhlal Hathi,17,-0.001,75,,77,76.1,Graduate,Degree and career,7,10
+P187,M. S. Gill,9,-0.006,100,60,100,90.0,Doctorate,Degree and career,1,8
+P269,Priya Ranjan Dasmunsi,11,-0.006,90,60,0,46.5,Postgraduate,Degree only,0,11
+P264,Pralhad Joshi,57,-0.007,75,60,35,55.2,Graduate,Degree and career,29,28
+P001,A. B. A. Ghani Khan Choudhury,9,-0.007,75,0,0,26.2,Graduate,Degree only,5,4
+P100,Giriraj Singh,18,-0.008,75,60,0,41.2,Graduate,Degree only,18,0
+P147,K. Chandrashekar Rao,4,-0.011,75,40,0,36.2,Graduate,Degree only,0,4
+P349,Sushilkumar Shinde,26,-0.012,75,60,35,55.2,Graduate,Degree and career,7,19
+P260,Piyush Goyal,67,-0.014,75,100,70,79.2,Graduate,Degree and career,30,37
+P358,Triguna Sen,27,-0.015,100,100,100,100.0,Doctorate,Degree and career,14,13
+P355,T. R. Baalu,38,-0.016,75,60,35,55.2,Graduate,Degree and career,11,27
+P284,Ram Jethmalani,15,-0.016,90,100,100,96.5,Postgraduate,Degree and career,6,9
+P327,Sheila Kaul,21,-0.017,75,60,35,55.2,Graduate,Degree and career,9,12
+P127,J. P. Nadda,50,-0.017,75,60,0,41.2,Graduate,Degree only,26,24
+P117,Harsh Vardhan,53,-0.018,90,60,70,74.5,Postgraduate,Degree and career,27,26
+P286,Ram Lakhan Singh Yadav,10,-0.019,25,,0,11.7,Secondary,Neither,6,4
+P085,Dinesh Singh,40,-0.02,75,60,0,41.2,Graduate,Degree only,19,21
+P303,Sachindra Chaudhuri,6,-0.023,90,100,100,96.5,Postgraduate,Degree and career,3,3
+P267,Pratap Chandra Chunder,17,-0.026,100,100,77,90.8,Doctorate,Degree and career,6,11
+P009,Ambika Soni,28,-0.027,90,60,0,46.5,Postgraduate,Degree only,5,23
+P014,Anant Prasad Sharma,17,-0.03,55,,0,25.7,Undergraduate (incomplete),Neither,8,9
+P005,Abdul Ghafoor,6,-0.032,90,100,0,56.5,Postgraduate,Degree only,4,2
+P356,T. T. Krishnamachari,56,-0.034,75,100,100,91.2,Graduate,Degree and career,28,28
+P297,Ravi Shankar Prasad,62,-0.035,90,60,70,74.5,Postgraduate,Degree and career,31,31
+P142,Jitan Ram Manjhi,17,-0.036,75,60,35,55.2,Graduate,Degree and career,9,8
+P171,Kinjarapu Yerran Naidu,8,-0.038,75,60,0,41.2,Graduate,Degree only,0,8
+P120,H. M. Patel,17,-0.039,75,100,100,91.2,Graduate,Degree and career,8,9
+P331,Shivraj Singh Chouhan,24,-0.039,90,60,0,46.5,Postgraduate,Degree only,12,12
+P183,M. Arunachalam,6,-0.044,90,60,70,74.5,Postgraduate,Degree and career,3,3
+P364,V. P. Singh,38,-0.045,75,100,0,51.2,Graduate,Degree only,21,17
+P140,Jaswant Singh,50,-0.05,75,60,50,61.2,Graduate,Degree and career,28,22
+P351,Swaran Singh,154,-0.051,90,100,35,70.5,Postgraduate,Degree and career,76,78
+P157,Kamal Nath,42,-0.054,75,100,70,79.2,Graduate,Degree and career,12,30
+P031,Ashwini Vaishnaw,43,-0.056,90,100,70,84.5,Postgraduate,Degree and career,22,21
+P325,Sharad Yadav,32,-0.058,75,60,0,41.2,Graduate,Degree only,16,16
+P338,Smriti Irani,31,-0.06,55,,70,63.0,Undergraduate (incomplete),Career only,13,18
+P049,Bhupender Yadav,22,-0.06,75,60,70,69.2,Graduate,Degree and career,5,17
+P042,Balwant Singh Ramoowalia,13,-0.062,90,60,0,46.5,Postgraduate,Degree only,8,5
+P040,Bali Ram Bhagat,31,-0.064,90,60,0,46.5,Postgraduate,Degree only,15,16
+P360,Uma Shankar Dikshit,17,-0.065,,,0,,Unknown,,15,2
+P178,L. K. Advani,56,-0.065,75,100,35,65.2,Graduate,Degree and career,26,30
+P132,S. Jaipal Reddy,27,-0.066,90,60,0,46.5,Postgraduate,Degree only,5,22
+P110,H. R. Bhardwaj,14,-0.066,75,60,70,69.2,Graduate,Degree and career,0,14
+P198,Mallikarjun Kharge,26,-0.068,75,60,35,55.2,Graduate,Degree and career,13,13
+P259,Pawan Kumar Bansal,30,-0.069,75,60,70,69.2,Graduate,Degree and career,14,16
+P118,Harsimrat Kaur Badal,25,-0.072,40,,0,18.7,Higher secondary,Neither,9,16
+P249,P. Ramachandran,16,-0.072,,,,,Unknown,,7,9
+P089,Fakhruddin Ali Ahmed,55,-0.077,75,100,70,79.2,Graduate,Degree and career,27,28
+P097,George Fernandes,67,-0.085,25,,70,49.0,Secondary,Career only,39,28
+P345,Sunil Dutt,6,-0.087,75,60,100,81.2,Graduate,Degree and career,0,6
+P130,Jagjivan Ram,140,-0.088,75,100,0,51.2,Graduate,Degree only,76,64
+P313,Satya Narayan Sinha,32,-0.089,75,60,0,41.2,Graduate,Degree only,22,10
+P050,Bijoy Krishna Handique,6,-0.09,90,100,0,56.5,Postgraduate,Degree only,0,6
+P032,Asoka Mehta,17,-0.092,75,100,85,85.2,Graduate,Degree and career,8,9
+P283,Rajnath Singh,53,-0.095,90,60,70,74.5,Postgraduate,Degree and career,34,19
+P036,B. Shankaranand,55,-0.096,75,100,35,65.2,Graduate,Degree and career,27,28
+P233,Narayan Rane,5,-0.098,25,,35,30.3,Secondary,Career only,3,2
+P300,S. K. Patil,54,-0.098,55,,70,63.0,Undergraduate (incomplete),Career only,27,27
+P055,Birendra Prasad Baishya,15,-0.107,90,60,,,Postgraduate,,7,8
+P066,C. P. Thakur,12,-0.108,90,100,100,96.5,Postgraduate,Degree and career,6,6
+P058,Buta Singh,45,-0.108,100,40,42,61.8,Doctorate,Degree and career,19,26
+P168,Keshav Dev Malaviya,32,-0.111,75,60,0,41.2,Graduate,Degree only,19,13
+P199,Mamata Banerjee,25,-0.113,90,0,0,31.5,Postgraduate,Degree only,9,16
+P224,Mukul Wasnik,18,-0.113,90,60,0,46.5,Postgraduate,Degree only,9,9
+P353,Syed Shahnawaz Hussain,18,-0.116,25,,0,11.7,Secondary,Neither,11,7
+P365,V. V. Giri,10,-0.117,75,100,100,91.2,Graduate,Degree and career,6,4
+P221,Mufti Mohammad Sayeed,6,-0.118,90,60,35,60.5,Postgraduate,Degree and career,4,2
+P065,C. P. Joshi,8,-0.118,100,40,70,73.0,Doctorate,Degree and career,3,5
+P104,Gulzarilal Nanda,103,-0.119,90,100,77,87.3,Postgraduate,Degree and career,53,50
+P222,Mukhtar Abbas Naqvi,18,-0.122,75,0,0,26.2,Graduate,Degree only,16,2
+P013,Anant Geete,11,-0.138,25,,0,11.7,Secondary,Neither,1,10
+P109,H. K. L. Bhagat,27,-0.14,90,60,35,60.5,Postgraduate,Degree and career,12,15
+P238,K. Natwar Singh,8,-0.141,75,100,100,91.2,Graduate,Degree and career,0,8
+P141,Jawaharlal Nehru,82,-0.142,75,100,50,71.2,Graduate,Degree and career,46,36
+P289,Ram Subhag Singh,12,-0.142,100,60,35,64.0,Doctorate,Degree and career,7,5
+P219,Morarji Desai,43,-0.142,75,100,70,79.2,Graduate,Degree and career,36,7
+P166,Kedar Pandey,11,-0.143,90,100,35,70.5,Postgraduate,Degree and career,8,3
+P061,C. K. Jaffer Sharief,32,-0.148,40,,0,18.7,Higher secondary,Neither,16,16
+P253,P. V. Narasimha Rao,102,-0.149,75,100,42,68.0,Graduate,Degree and career,45,57
+P301,S. M. Krishna,21,-0.151,90,60,35,60.5,Postgraduate,Degree and career,7,14
+P258,Paty Ripple Kyndiah,8,-0.154,75,60,,,Graduate,,0,8
+P010,Amit Shah,34,-0.155,55,,35,44.3,Undergraduate (incomplete),Career only,22,12
+P194,Mahaveer Prasad,10,-0.155,90,60,35,60.5,Postgraduate,Degree and career,0,10
+P337,Sitaram Kesri,13,-0.157,,,0,,Unknown,,10,3
+P083,Dharmendra Pradhan,39,-0.16,90,60,0,46.5,Postgraduate,Degree only,16,23
+P305,Sahib Singh Verma,14,-0.161,100,60,35,64.0,Doctorate,Degree and career,12,2
+P090,Farooq Abdullah,16,-0.165,75,60,35,55.2,Graduate,Degree and career,7,9
+P315,Satyanarayan Jatiya,37,-0.166,100,60,0,50.0,Doctorate,Degree only,18,19
+P282,Rajiv Gandhi,33,-0.175,55,,70,63.0,Undergraduate (incomplete),Career only,16,17
+P107,H. D. Deve Gowda,15,-0.175,40,,0,18.7,Higher secondary,Neither,7,8
+P191,Madhavsinh Solanki,10,-0.176,75,,35,53.7,Graduate,Degree and career,0,10
+P317,Kumari Selja,15,-0.177,90,60,0,46.5,Postgraduate,Degree only,4,11
+P213,Mohan Dharia,22,-0.179,75,100,35,65.2,Graduate,Degree and career,10,12
+P330,Shivraj Patil,14,-0.179,90,60,35,60.5,Postgraduate,Degree and career,0,14
+P368,Vayalar Ravi,19,-0.185,90,60,0,46.5,Postgraduate,Degree only,4,15
+P186,M. M. Pallam Raju,8,-0.186,90,60,35,60.5,Postgraduate,Degree and career,4,4
+P103,Govind Ballabh Pant,39,-0.19,75,100,70,79.2,Graduate,Degree and career,19,20
+P028,Ashok Gajapathi Raju,13,-0.203,25,,0,11.7,Secondary,Neither,13,0
+P306,Saifuddin Soz,7,-0.205,90,60,77,77.3,Postgraduate,Degree and career,4,3
+P041,Balram Jakhar,31,-0.207,75,60,35,55.2,Graduate,Degree and career,18,13
+P033,Atal Bihari Vajpayee,44,-0.212,90,60,35,60.5,Postgraduate,Degree and career,24,20
+P172,Kiren Rijiju,38,-0.212,75,60,0,41.2,Graduate,Degree only,20,18
+P307,Salman Khurshid,10,-0.214,90,100,77,87.3,Postgraduate,Degree and career,6,4
+P344,Sunder Lal Patwa,8,-0.219,40,,0,18.7,Higher secondary,Neither,5,3
+P088,Durga Prasad Dhar,19,-0.222,75,60,0,41.2,Graduate,Degree only,11,8
+P359,Uma Bharti,5,-0.225,0,,35,18.7,Below secondary,Career only,4,1
+P256,Parshottam Rupala,11,-0.226,75,60,35,55.2,Graduate,Degree and career,5,6
+P017,Annpurna Devi,8,-0.232,90,60,0,46.5,Postgraduate,Degree only,8,0
+P176,Kotla Vijaya Bhaskara Reddy,20,-0.234,75,60,0,41.2,Graduate,Degree only,11,9
+P310,Sarbananda Sonowal,19,-0.243,75,60,0,41.2,Graduate,Degree only,5,14
+P203,Manohar Joshi,4,-0.251,100,40,70,73.0,Doctorate,Degree and career,0,4
+P159,Kantilal Bhuria,12,-0.253,90,60,0,46.5,Postgraduate,Degree only,4,8
+P126,Indrajit Gupta,14,-0.254,75,100,77,82.0,Graduate,Degree and career,6,8
+P158,Kamalapati Tripathi,10,-0.256,75,60,77,72.0,Graduate,Degree and career,9,1
+P023,Arjun Singh,38,-0.264,75,100,0,51.2,Graduate,Degree only,19,19
+P082,Devi Lal,7,-0.264,0,,0,0.0,Below secondary,Neither,7,0
+P336,Sikander Bakht,15,-0.274,75,60,35,55.2,Graduate,Degree and career,9,6
+P211,Meira Kumar,15,-0.275,90,100,70,84.5,Postgraduate,Degree and career,0,15
+P124,I. K. Gujral,19,-0.301,100,40,0,45.0,Doctorate,Degree only,7,12
+P335,Siddhartha Shankar Ray,6,-0.314,75,100,70,79.2,Graduate,Degree and career,4,2
+P188,M. S. Gurupadaswamy,8,-0.337,90,60,35,60.5,Postgraduate,Degree and career,4,4
+P182,Lalu Prasad Yadav,11,-0.347,75,60,0,41.2,Graduate,Degree only,0,11
+P125,Indira Gandhi,115,-0.348,55,,0,25.7,Undergraduate (incomplete),Neither,57,58
+P003,A. R. Antulay,6,-0.355,75,100,42,68.0,Graduate,Degree and career,5,1
+P280,Raj Narain,5,-0.369,90,100,0,56.5,Postgraduate,Degree only,5,0
+P112,Hafiz Mohammad Ibrahim,6,-0.374,75,100,70,79.2,Graduate,Degree and career,4,2
+P227,Murli Deora,7,-0.378,75,60,70,69.2,Graduate,Degree and career,0,7
+P225,Mulayam Singh Yadav,7,-0.407,90,40,35,55.5,Postgraduate,Degree and career,6,1
+P381,Yashwantrao Chavan,21,-0.416,75,100,35,65.2,Graduate,Degree and career,20,1
+P020,Arif Mohammad Khan,4,-0.416,75,40,7,39.0,Graduate,Degree only,4,0
+P069,Chandra Shekhar,11,-0.444,90,100,0,56.5,Postgraduate,Degree only,7,4
+P261,Praful Patel,7,-0.466,75,60,70,69.2,Graduate,Degree and career,2,5
+P382,Zail Singh,8,-0.545,25,,0,11.7,Secondary,Neither,7,1
+P234,Narendra Modi,25,-0.796,90,0,0,31.5,Postgraduate,Degree only,11,14
+P086,Dinesh Trivedi,7,-1.0,90,100,70,84.5,Postgraduate,Degree and career,4,3

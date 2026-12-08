@@ -1,0 +1,83 @@
+unscripted scored turns 7478, ministers 318
+
+=== by decade: 2010s against 2020s
+
+  overall score: all turns 2010s 1.85 (n 1203)  2020s 1.72 (n 784)  change -0.13
+    same ministers in both periods (19 with 3+ turns in each): mean change -0.10  95% interval -0.21 to -0.00; 15 of 19 fell
+    2010s: those who stayed 1.84 (n 448), those who left 1.87 (n 755)
+    2020s: those who stayed 1.73 (n 434), new entrants 1.71 (n 350)
+    stayers' own change -0.11; new entrants against the leavers they replaced -0.15; new entrants against stayers in 2020s -0.02
+
+  engages the other side: all turns 2010s 1.56 (n 1203)  2020s 1.32 (n 784)  change -0.24
+    same ministers in both periods (19 with 3+ turns in each): mean change -0.20  95% interval -0.37 to -0.05; 15 of 19 fell
+    2010s: those who stayed 1.54 (n 448), those who left 1.58 (n 755)
+    2020s: those who stayed 1.35 (n 434), new entrants 1.28 (n 350)
+    stayers' own change -0.19; new entrants against the leavers they replaced -0.29; new entrants against stayers in 2020s -0.07
+
+  blames others (share of turns): all turns 2010s 0.12 (n 1203)  2020s 0.29 (n 784)  change +0.17
+    same ministers in both periods (19 with 3+ turns in each): mean change +0.09  95% interval +0.01 to +0.18; 5 of 19 fell
+    2010s: those who stayed 0.13 (n 448), those who left 0.11 (n 755)
+    2020s: those who stayed 0.33 (n 434), new entrants 0.23 (n 350)
+    stayers' own change +0.20; new entrants against the leavers they replaced +0.13; new entrants against stayers in 2020s -0.10
+
+=== same government only: 2014-2019 against 2020-2026
+
+  overall score: all turns 2014-2019 1.88 (n 693)  2020-2026 1.72 (n 784)  change -0.16
+    same ministers in both periods (19 with 3+ turns in each): mean change -0.10  95% interval -0.21 to -0.00; 15 of 19 fell
+    2014-2019: those who stayed 1.84 (n 448), those who left 1.95 (n 245)
+    2020-2026: those who stayed 1.73 (n 434), new entrants 1.71 (n 350)
+    stayers' own change -0.11; new entrants against the leavers they replaced -0.24; new entrants against stayers in 2020-2026 -0.02
+
+  engages the other side: all turns 2014-2019 1.57 (n 693)  2020-2026 1.32 (n 784)  change -0.25
+    same ministers in both periods (19 with 3+ turns in each): mean change -0.20  95% interval -0.37 to -0.05; 15 of 19 fell
+    2014-2019: those who stayed 1.54 (n 448), those who left 1.61 (n 245)
+    2020-2026: those who stayed 1.35 (n 434), new entrants 1.28 (n 350)
+    stayers' own change -0.19; new entrants against the leavers they replaced -0.33; new entrants against stayers in 2020-2026 -0.07
+
+  blames others (share of turns): all turns 2014-2019 0.13 (n 693)  2020-2026 0.29 (n 784)  change +0.16
+    same ministers in both periods (19 with 3+ turns in each): mean change +0.09  95% interval +0.01 to +0.18; 5 of 19 fell
+    2014-2019: those who stayed 0.13 (n 448), those who left 0.11 (n 245)
+    2020-2026: those who stayed 0.33 (n 434), new entrants 0.23 (n 350)
+    stayers' own change +0.20; new entrants against the leavers they replaced +0.12; new entrants against stayers in 2020-2026 -0.10
+
+=== earlier pair, for comparison: 2000s against 2010s
+
+  overall score: all turns 2000s 1.82 (n 1241)  2010s 1.85 (n 1203)  change +0.03
+    same ministers in both periods (36 with 3+ turns in each): mean change -0.04  95% interval -0.12 to +0.04; 18 of 36 fell
+    2000s: those who stayed 1.87 (n 477), those who left 1.79 (n 764)
+    2010s: those who stayed 1.86 (n 635), new entrants 1.85 (n 568)
+    stayers' own change -0.01; new entrants against the leavers they replaced +0.06; new entrants against stayers in 2010s -0.00
+
+  engages the other side: all turns 2000s 1.56 (n 1241)  2010s 1.56 (n 1203)  change +0.01
+    same ministers in both periods (36 with 3+ turns in each): mean change -0.08  95% interval -0.16 to -0.01; 21 of 36 fell
+    2000s: those who stayed 1.61 (n 477), those who left 1.52 (n 764)
+    2010s: those who stayed 1.59 (n 635), new entrants 1.54 (n 568)
+    stayers' own change -0.02; new entrants against the leavers they replaced +0.01; new entrants against stayers in 2010s -0.05
+
+  blames others (share of turns): all turns 2000s 0.15 (n 1241)  2010s 0.12 (n 1203)  change -0.03
+    same ministers in both periods (36 with 3+ turns in each): mean change +0.02  95% interval -0.02 to +0.07; 18 of 36 fell
+    2000s: those who stayed 0.12 (n 477), those who left 0.16 (n 764)
+    2010s: those who stayed 0.11 (n 635), new entrants 0.13 (n 568)
+    stayers' own change -0.02; new entrants against the leavers they replaced -0.03; new entrants against stayers in 2010s +0.03
+
+=== Decade effects on the adjusted overall score, relative to the 2010s
+  1950s: all turns -0.00   within the same ministers +0.25
+  1960s: all turns -0.07   within the same ministers +0.19
+  1970s: all turns -0.10   within the same ministers +0.12
+  1980s: all turns -0.05   within the same ministers +0.10
+  1990s: all turns -0.11   within the same ministers +0.01
+  2000s: all turns -0.03   within the same ministers +0.00
+  2020s: all turns -0.13   within the same ministers -0.08
+
+=== Ministers' own level (fixed effect, decade effects removed), by decade of first scored turn; ministers with 4+ turns
+  entered 1950s:  21 ministers, mean level -0.13
+  entered 1960s:  29 ministers, mean level -0.08
+  entered 1970s:  31 ministers, mean level -0.08
+  entered 1980s:  43 ministers, mean level -0.03
+  entered 1990s:  62 ministers, mean level +0.04
+  entered 2000s:  52 ministers, mean level +0.06
+  entered 2010s:  33 ministers, mean level +0.07
+  entered 2020s:  17 ministers, mean level +0.06
+
+CAUTION on the two tables above: with a fixed effect per minister, a steady trend over time cannot be told apart from a steady trend
+across entry cohorts or over a career (the two tables mirror each other). Read only the paired comparisons further up.

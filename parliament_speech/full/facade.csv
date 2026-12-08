@@ -1,0 +1,17 @@
+speech_measure,index_part,ministers,r,ci_low,ci_high
+overall,A_degree,279,+0.02,-0.10,+0.14
+overall,Q_credibility,234,+0.06,-0.10,+0.22
+overall,T_career,280,+0.13,+0.02,+0.24
+overall,index,275,+0.12,-0.00,+0.25
+answers_the_point,A_degree,279,+0.06,-0.07,+0.20
+answers_the_point,T_career,280,+0.17,+0.06,+0.29
+gives_reasons,A_degree,279,-0.02,-0.13,+0.09
+gives_reasons,T_career,280,+0.15,+0.04,+0.27
+uses_evidence,A_degree,279,-0.01,-0.12,+0.09
+uses_evidence,T_career,280,+0.04,-0.07,+0.15
+engages_other_side,A_degree,279,+0.05,-0.06,+0.18
+engages_other_side,T_career,280,+0.22,+0.11,+0.32
+specific_policy,A_degree,279,-0.03,-0.15,+0.08
+specific_policy,T_career,280,-0.05,-0.16,+0.06
+command_of_subject,A_degree,279,+0.08,-0.06,+0.22
+command_of_subject,T_career,280,+0.13,+0.03,+0.24

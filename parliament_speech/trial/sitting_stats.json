@@ -1,0 +1,642 @@
+[
+ {
+  "house": "ls",
+  "date": "1959-02-19",
+  "file": "raw/ls_ia/1959-02-19_eparlib.nic.in.1551.txt.gz",
+  "words": 62287,
+  "turns": 537,
+  "minister_turns_150": 13
+ },
+ {
+  "house": "ls",
+  "date": "1953-03-19",
+  "file": "raw/ls_ia/1953-03-19_eparlib.nic.in.55524.txt.gz",
+  "words": 51658,
+  "turns": 478,
+  "minister_turns_150": 9
+ },
+ {
+  "house": "ls",
+  "date": "1952-07-15",
+  "file": "raw/ls_ia/1952-07-15_eparlib.nic.in.55454.txt.gz",
+  "words": 41406,
+  "turns": 457,
+  "minister_turns_150": 8
+ },
+ {
+  "house": "ls",
+  "date": "1959-03-12",
+  "file": "raw/ls_ia/1959-03-12_eparlib.nic.in.1692.txt.gz",
+  "words": 88402,
+  "turns": 532,
+  "minister_turns_150": 23
+ },
+ {
+  "house": "ls",
+  "date": "1953-08-10",
+  "file": "raw/ls_ia/1953-08-10_eparlib.nic.in.55564.txt.gz",
+  "words": 44599,
+  "turns": 307,
+  "minister_turns_150": 10
+ },
+ {
+  "house": "ls",
+  "date": "1954-09-01",
+  "file": "raw/ls_ia/1954-09-01_eparlib.nic.in.55642.txt.gz",
+  "words": 57391,
+  "turns": 450,
+  "minister_turns_150": 9
+ },
+ {
+  "house": "rs",
+  "date": "1955-03-19",
+  "file": "raw/rs/1955-03-19_s009.txt.gz",
+  "words": 20866,
+  "turns": 71,
+  "minister_turns_150": 1
+ },
+ {
+  "house": "rs",
+  "date": "1955-08-26",
+  "file": "raw/rs/1955-08-26_s010.txt.gz",
+  "words": 30315,
+  "turns": 223,
+  "minister_turns_150": 0
+ },
+ {
+  "house": "rs",
+  "date": "1953-04-16",
+  "file": "raw/rs/1953-04-16_s003.txt.gz",
+  "words": 39639,
+  "turns": 406,
+  "minister_turns_150": 8
+ },
+ {
+  "house": "rs",
+  "date": "1957-12-20",
+  "file": "raw/rs/1957-12-20_s019.txt.gz",
+  "words": 44415,
+  "turns": 483,
+  "minister_turns_150": 0
+ },
+ {
+  "house": "ls",
+  "date": "1966-04-27",
+  "file": "raw/ls_ia/1966-04-27_eparlib.nic.in.55571.txt.gz",
+  "words": 102722,
+  "turns": 765,
+  "minister_turns_150": 14
+ },
+ {
+  "house": "ls",
+  "date": "1962-05-25",
+  "file": "raw/ls_ia/1962-05-25_eparlib.nic.in.2867.txt.gz",
+  "words": 86742,
+  "turns": 620,
+  "minister_turns_150": 34
+ },
+ {
+  "house": "ls",
+  "date": "1961-08-18",
+  "file": "raw/ls_ia/1961-08-18_eparlib.nic.in.55237.txt.gz",
+  "words": 85013,
+  "turns": 737,
+  "minister_turns_150": 33
+ },
+ {
+  "house": "ls",
+  "date": "1969-05-05",
+  "file": "raw/ls_ia/1969-05-05_eparlib.nic.in.2507.txt.gz",
+  "words": 6440,
+  "turns": 19,
+  "minister_turns_150": 0
+ },
+ {
+  "house": "ls",
+  "date": "1967-07-14",
+  "file": "raw/ls_ia/1967-07-14_eparlib.nic.in.2376.txt.gz",
+  "words": 92771,
+  "turns": 790,
+  "minister_turns_150": 30
+ },
+ {
+  "house": "ls",
+  "date": "1967-11-24",
+  "file": "raw/ls_ia/1967-11-24_eparlib.nic.in.2402.txt.gz",
+  "words": 133621,
+  "turns": 953,
+  "minister_turns_150": 76
+ },
+ {
+  "house": "rs",
+  "date": "1967-08-08",
+  "file": "raw/rs/1967-08-08_s061.txt.gz",
+  "words": 46753,
+  "turns": 349,
+  "minister_turns_150": 24
+ },
+ {
+  "house": "rs",
+  "date": "1968-03-05",
+  "file": "raw/rs/1968-03-05_s063.txt.gz",
+  "words": 82611,
+  "turns": 493,
+  "minister_turns_150": 10
+ },
+ {
+  "house": "rs",
+  "date": "1967-07-26",
+  "file": "raw/rs/1967-07-26_s061.txt.gz",
+  "words": 64153,
+  "turns": 471,
+  "minister_turns_150": 7
+ },
+ {
+  "house": "rs",
+  "date": "1961-12-06",
+  "file": "raw/rs/1961-12-06_s036.txt.gz",
+  "words": 41944,
+  "turns": 312,
+  "minister_turns_150": 1
+ },
+ {
+  "house": "ls",
+  "date": "1978-02-23",
+  "file": "raw/ls_ia/1978-02-23_eparlib.nic.in.2228.txt.gz",
+  "words": 88344,
+  "turns": 408,
+  "minister_turns_150": 9
+ },
+ {
+  "house": "ls",
+  "date": "1974-03-28",
+  "file": "raw/ls_ia/1974-03-28_eparlib.nic.in.1926.txt.gz",
+  "words": 92914,
+  "turns": 337,
+  "minister_turns_150": 14
+ },
+ {
+  "house": "ls",
+  "date": "1973-03-14",
+  "file": "raw/ls_ia/1973-03-14_eparlib.nic.in.2106.txt.gz",
+  "words": 95055,
+  "turns": 314,
+  "minister_turns_150": 2
+ },
+ {
+  "house": "ls",
+  "date": "1971-11-17",
+  "file": "raw/ls_ia/1971-11-17_eparlib.nic.in.1995.txt.gz",
+  "words": 98851,
+  "turns": 457,
+  "minister_turns_150": 5
+ },
+ {
+  "house": "ls",
+  "date": "1975-05-06",
+  "file": "raw/ls_ia/1975-05-06_eparlib.nic.in.1155.txt.gz",
+  "words": 88717,
+  "turns": 286,
+  "minister_turns_150": 8
+ },
+ {
+  "house": "ls",
+  "date": "1972-11-23",
+  "file": "raw/ls_ia/1972-11-23_eparlib.nic.in.1066.txt.gz",
+  "words": 91273,
+  "turns": 301,
+  "minister_turns_150": 16
+ },
+ {
+  "house": "rs",
+  "date": "1976-02-03",
+  "file": "raw/rs/1976-02-03_s094.txt.gz",
+  "words": 32156,
+  "turns": 87,
+  "minister_turns_150": 1
+ },
+ {
+  "house": "rs",
+  "date": "1974-08-16",
+  "file": "raw/rs/1974-08-16_s089.txt.gz",
+  "words": 35343,
+  "turns": 234,
+  "minister_turns_150": 7
+ },
+ {
+  "house": "rs",
+  "date": "1975-05-09",
+  "file": "raw/rs/1975-05-09_s092.txt.gz",
+  "words": 54617,
+  "turns": 357,
+  "minister_turns_150": 8
+ },
+ {
+  "house": "rs",
+  "date": "1971-06-11",
+  "file": "raw/rs/1971-06-11_s076.txt.gz",
+  "words": 54588,
+  "turns": 309,
+  "minister_turns_150": 0
+ },
+ {
+  "house": "ls",
+  "date": "1987-08-04",
+  "file": "raw/ls_ia/1987-08-04_eparlib.nic.in.3855.txt.gz",
+  "words": 105906,
+  "turns": 504,
+  "minister_turns_150": 21
+ },
+ {
+  "house": "ls",
+  "date": "1984-08-24",
+  "file": "raw/ls_ia/1984-08-24_eparlib.nic.in.965.txt.gz",
+  "words": 124204,
+  "turns": 418,
+  "minister_turns_150": 8
+ },
+ {
+  "house": "ls",
+  "date": "1980-07-02",
+  "file": "raw/ls_ia/1980-07-02_eparlib.nic.in.2753.txt.gz",
+  "words": 115562,
+  "turns": 430,
+  "minister_turns_150": 4
+ },
+ {
+  "house": "ls",
+  "date": "1988-11-16",
+  "file": "raw/ls_ia/1988-11-16_eparlib.nic.in.2000.txt.gz",
+  "words": 106497,
+  "turns": 637,
+  "minister_turns_150": 50
+ },
+ {
+  "house": "ls",
+  "date": "1986-03-20",
+  "file": "raw/ls_ia/1986-03-20_eparlib.nic.in.1204.txt.gz",
+  "words": 86146,
+  "turns": 396,
+  "minister_turns_150": 12
+ },
+ {
+  "house": "ls",
+  "date": "1985-08-06",
+  "file": "raw/ls_ia/1985-08-06_eparlib.nic.in.1189.txt.gz",
+  "words": 107437,
+  "turns": 370,
+  "minister_turns_150": 18
+ },
+ {
+  "house": "rs",
+  "date": "1980-06-27",
+  "file": "raw/rs/1980-06-27_s114.txt.gz",
+  "words": 52488,
+  "turns": 305,
+  "minister_turns_150": 9
+ },
+ {
+  "house": "rs",
+  "date": "1985-08-28",
+  "file": "raw/rs/1985-08-28_s135.txt.gz",
+  "words": 28605,
+  "turns": 75,
+  "minister_turns_150": 3
+ },
+ {
+  "house": "rs",
+  "date": "1980-01-24",
+  "file": "raw/rs/1980-01-24_s112.txt.gz",
+  "words": 30897,
+  "turns": 121,
+  "minister_turns_150": 13
+ },
+ {
+  "house": "rs",
+  "date": "1987-03-18",
+  "file": "raw/rs/1987-03-18_s141.txt.gz",
+  "words": 73614,
+  "turns": 237,
+  "minister_turns_150": 25
+ },
+ {
+  "house": "ls",
+  "date": "1995-05-03",
+  "file": "raw/ls_ia/1995-05-03_eparlib.nic.in.3623.txt.gz",
+  "words": 139797,
+  "turns": 445,
+  "minister_turns_150": 2
+ },
+ {
+  "house": "ls",
+  "date": "1992-02-25",
+  "file": "raw/ls_ia/1992-02-25_eparlib.nic.in.3296.txt.gz",
+  "words": 85754,
+  "turns": 459,
+  "minister_turns_150": 4
+ },
+ {
+  "house": "ls",
+  "date": "1993-05-10",
+  "file": "raw/ls_ia/1993-05-10_eparlib.nic.in.3405.txt.gz",
+  "words": 111940,
+  "turns": 312,
+  "minister_turns_150": 7
+ },
+ {
+  "house": "ls",
+  "date": "1993-05-05",
+  "file": "raw/ls_ia/1993-05-05_eparlib.nic.in.2842.txt.gz",
+  "words": 111169,
+  "turns": 593,
+  "minister_turns_150": 7
+ },
+ {
+  "house": "ls",
+  "date": "1997-03-12",
+  "file": "raw/ls_ia/1997-03-12_eparlib.nic.in.3523.txt.gz",
+  "words": 208514,
+  "turns": 952,
+  "minister_turns_150": 3
+ },
+ {
+  "house": "ls",
+  "date": "1992-12-08",
+  "file": "raw/ls_ia/1992-12-08_eparlib.nic.in.2820.txt.gz",
+  "words": 62276,
+  "turns": 143,
+  "minister_turns_150": 1
+ },
+ {
+  "house": "rs",
+  "date": "1993-08-06",
+  "file": "raw/rs/1993-08-06_s168.txt.gz",
+  "words": 61520,
+  "turns": 391,
+  "minister_turns_150": 9
+ },
+ {
+  "house": "rs",
+  "date": "1994-04-28",
+  "file": "raw/rs/1994-04-28_s170.txt.gz",
+  "words": 76727,
+  "turns": 259,
+  "minister_turns_150": 8
+ },
+ {
+  "house": "rs",
+  "date": "1993-05-05",
+  "file": "raw/rs/1993-05-05_s167.txt.gz",
+  "words": 87496,
+  "turns": 279,
+  "minister_turns_150": 9
+ },
+ {
+  "house": "rs",
+  "date": "1995-06-01",
+  "file": "raw/rs/1995-06-01_s173.txt.gz",
+  "words": 75656,
+  "turns": 389,
+  "minister_turns_150": 1
+ },
+ {
+  "house": "ls",
+  "date": "2000-05-15",
+  "file": "raw/ls_ia/2000-05-15_eparlib.nic.in.759611.txt.gz",
+  "words": 125900,
+  "turns": 658,
+  "minister_turns_150": 33
+ },
+ {
+  "house": "ls",
+  "date": "2000-11-21",
+  "file": "raw/ls_ia/2000-11-21_eparlib.nic.in.759442.txt.gz",
+  "words": 78311,
+  "turns": 268,
+  "minister_turns_150": 10
+ },
+ {
+  "house": "ls",
+  "date": "2002-08-01",
+  "file": "raw/ls_ia/2002-08-01_eparlib.nic.in.759574.txt.gz",
+  "words": 133328,
+  "turns": 626,
+  "minister_turns_150": 39
+ },
+ {
+  "house": "ls",
+  "date": "2001-03-07",
+  "file": "raw/ls_ia/2001-03-07_eparlib.nic.in.759619.txt.gz",
+  "words": 172077,
+  "turns": 835,
+  "minister_turns_150": 26
+ },
+ {
+  "house": "ls",
+  "date": "2000-08-21",
+  "file": "raw/ls_ia/2000-08-21_eparlib.nic.in.759433.txt.gz",
+  "words": 160761,
+  "turns": 863,
+  "minister_turns_150": 33
+ },
+ {
+  "house": "ls",
+  "date": "2001-11-28",
+  "file": "raw/ls_ia/2001-11-28_eparlib.nic.in.759607.txt.gz",
+  "words": 160555,
+  "turns": 747,
+  "minister_turns_150": 41
+ },
+ {
+  "house": "rs",
+  "date": "2001-03-02",
+  "file": "raw/rs/2001-03-02_s192.txt.gz",
+  "words": 90475,
+  "turns": 306,
+  "minister_turns_150": 36
+ },
+ {
+  "house": "rs",
+  "date": "2008-03-19",
+  "file": "raw/rs/2008-03-19_s213.txt.gz",
+  "words": 120031,
+  "turns": 393,
+  "minister_turns_150": 28
+ },
+ {
+  "house": "rs",
+  "date": "2004-07-12",
+  "file": "raw/rs/2004-07-12_s202.txt.gz",
+  "words": 85073,
+  "turns": 264,
+  "minister_turns_150": 32
+ },
+ {
+  "house": "rs",
+  "date": "2001-12-18",
+  "file": "raw/rs/2001-12-18_s194.txt.gz",
+  "words": 139383,
+  "turns": 462,
+  "minister_turns_150": 56
+ },
+ {
+  "house": "ls",
+  "date": "2012-05-21",
+  "file": "raw/ls_ia/2012-05-21_eparlib.nic.in.758608.txt.gz",
+  "words": 157269,
+  "turns": 702,
+  "minister_turns_150": 64
+ },
+ {
+  "house": "ls",
+  "date": "2016-11-18",
+  "file": "raw/ls_ia/2016-11-18_eparlib.nic.in.758941.txt.gz",
+  "words": 7405,
+  "turns": 70,
+  "minister_turns_150": 0
+ },
+ {
+  "house": "ls",
+  "date": "2012-04-30",
+  "file": "raw/ls_ia/2012-04-30_eparlib.nic.in.758594.txt.gz",
+  "words": 192411,
+  "turns": 707,
+  "minister_turns_150": 107
+ },
+ {
+  "house": "ls",
+  "date": "2017-02-09",
+  "file": "raw/ls_ia/2017-02-09_eparlib.nic.in.758965.txt.gz",
+  "words": 100535,
+  "turns": 326,
+  "minister_turns_150": 9
+ },
+ {
+  "house": "ls",
+  "date": "2015-11-26",
+  "file": "raw/ls_ia/2015-11-26_eparlib.nic.in.758886.txt.gz",
+  "words": 55305,
+  "turns": 226,
+  "minister_turns_150": 3
+ },
+ {
+  "house": "ls",
+  "date": "2014-11-26",
+  "file": "raw/ls_ia/2014-11-26_eparlib.nic.in.758785.txt.gz",
+  "words": 66229,
+  "turns": 349,
+  "minister_turns_150": 3
+ },
+ {
+  "house": "rs",
+  "date": "2019-02-04",
+  "file": "raw/rs/2019-02-04_s248.txt.gz",
+  "words": 97010,
+  "turns": 191,
+  "minister_turns_150": 16
+ },
+ {
+  "house": "rs",
+  "date": "2010-08-09",
+  "file": "raw/rs/2010-08-09_s220.txt.gz",
+  "words": 135266,
+  "turns": 580,
+  "minister_turns_150": 30
+ },
+ {
+  "house": "rs",
+  "date": "2010-12-08",
+  "file": "raw/rs/2010-12-08_s221.txt.gz",
+  "words": 65112,
+  "turns": 125,
+  "minister_turns_150": 19
+ },
+ {
+  "house": "rs",
+  "date": "2018-03-22",
+  "file": "raw/rs/2018-03-22_s245.txt.gz",
+  "words": 83385,
+  "turns": 256,
+  "minister_turns_150": 14
+ },
+ {
+  "house": "rs",
+  "date": "2020-03-04",
+  "file": "raw/rs/2020-03-04_s251.txt.gz",
+  "words": 2518,
+  "turns": 11,
+  "minister_turns_150": 1
+ },
+ {
+  "house": "rs",
+  "date": "2024-12-12",
+  "file": "raw/rs/2024-12-12_s266.txt.gz",
+  "words": 11840,
+  "turns": 45,
+  "minister_turns_150": 2
+ },
+ {
+  "house": "rs",
+  "date": "2024-02-08",
+  "file": "raw/rs/2024-02-08_s263.txt.gz",
+  "words": 70760,
+  "turns": 291,
+  "minister_turns_150": 6
+ },
+ {
+  "house": "rs",
+  "date": "2021-03-25",
+  "file": "raw/rs/2021-03-25_s253.txt.gz",
+  "words": 25633,
+  "turns": 66,
+  "minister_turns_150": 1
+ },
+ {
+  "house": "rs",
+  "date": "2021-02-11",
+  "file": "raw/rs/2021-02-11_s253.txt.gz",
+  "words": 65166,
+  "turns": 373,
+  "minister_turns_150": 13
+ },
+ {
+  "house": "rs",
+  "date": "2026-03-11",
+  "file": "raw/rs/2026-03-11_s270.txt.gz",
+  "words": 61852,
+  "turns": 207,
+  "minister_turns_150": 0
+ },
+ {
+  "house": "rs",
+  "date": "2020-02-01",
+  "file": "raw/rs/2020-02-01_s251.txt.gz",
+  "words": 511,
+  "turns": 6,
+  "minister_turns_150": 0
+ },
+ {
+  "house": "rs",
+  "date": "2022-03-30",
+  "file": "raw/rs/2022-03-30_s256.txt.gz",
+  "words": 84757,
+  "turns": 562,
+  "minister_turns_150": 0
+ },
+ {
+  "house": "rs",
+  "date": "2025-12-01",
+  "file": "raw/rs/2025-12-01_s269.txt.gz",
+  "words": 40718,
+  "turns": 171,
+  "minister_turns_150": 2
+ },
+ {
+  "house": "rs",
+  "date": "2023-12-13",
+  "file": "raw/rs/2023-12-13_s262.txt.gz",
+  "words": 52363,
+  "turns": 304,
+  "minister_turns_150": 6
+ }
+]

@@ -1,0 +1,9 @@
+# Downloads and regenerable intermediates (large; rebuild with the scripts)
+parliament_speech/raw/
+parliament_speech/pilot/
+parliament_speech/logs/
+parliament_speech/full/cand_*.jsonl.gz
+parliament_speech/full/score_in/
+cabinet_education/raw/
+.venv/
+__pycache__/

@@ -1,0 +1,109 @@
+scored files cover 4839 of 4839 drawn turns; scorable 4170
+type counts {'supplementary': 1970, 'prepared': 392, 'reply': 1553, 'exchange': 255}
+
+ALL SCORABLE, by decade
+  1950s      n  290 mean 2.05  low(<1)   5%  answers 2.25 gives_r 2.23 uses_ev 1.89 engages 1.89 specifi 1.69 command 2.26  attack 1% blame 6% interrupted 3%
+  1960s      n  416 mean 1.82  low(<1)   7%  answers 2.08 gives_r 1.96 uses_ev 1.62 engages 1.73 specifi 1.48 command 1.99  attack 2% blame 5% interrupted 5%
+  1970s      n  461 mean 1.84  low(<1)   6%  answers 2.07 gives_r 1.95 uses_ev 1.70 engages 1.68 specifi 1.52 command 2.04  attack 3% blame 10% interrupted 7%
+  1980s      n  493 mean 1.89  low(<1)   5%  answers 2.06 gives_r 1.93 uses_ev 1.86 engages 1.70 specifi 1.65 command 2.09  attack 3% blame 10% interrupted 10%
+  1990s      n  533 mean 1.78  low(<1)   7%  answers 1.94 gives_r 1.85 uses_ev 1.71 engages 1.54 specifi 1.60 command 1.99  attack 1% blame 10% interrupted 8%
+  2000s      n  893 mean 1.83  low(<1)   6%  answers 1.98 gives_r 1.81 uses_ev 1.85 engages 1.48 specifi 1.77 command 2.04  attack 1% blame 10% interrupted 9%
+  2010s      n  631 mean 1.86  low(<1)   5%  answers 2.01 gives_r 1.85 uses_ev 1.86 engages 1.48 specifi 1.82 command 2.08  attack 0% blame 10% interrupted 16%
+  2020s      n  453 mean 1.70  low(<1)  10%  answers 1.84 gives_r 1.65 uses_ev 1.85 engages 1.12 specifi 1.74 command 1.94  attack 6% blame 28% interrupted 26%
+
+UNSCRIPTED ONLY (reply, supplementary, exchange), by decade
+  1950s      n  259 mean 2.00  low(<1)   5%  answers 2.25 gives_r 2.21 uses_ev 1.82 engages 1.89 specifi 1.61 command 2.22  attack 2% blame 6% interrupted 3%
+  1960s      n  384 mean 1.78  low(<1)   8%  answers 2.08 gives_r 1.95 uses_ev 1.54 engages 1.73 specifi 1.42 command 1.95  attack 3% blame 5% interrupted 5%
+  1970s      n  425 mean 1.81  low(<1)   6%  answers 2.07 gives_r 1.95 uses_ev 1.67 engages 1.68 specifi 1.47 command 2.01  attack 4% blame 11% interrupted 7%
+  1980s      n  428 mean 1.85  low(<1)   6%  answers 2.06 gives_r 1.93 uses_ev 1.79 engages 1.70 specifi 1.59 command 2.06  attack 4% blame 11% interrupted 11%
+  1990s      n  482 mean 1.75  low(<1)   8%  answers 1.94 gives_r 1.84 uses_ev 1.65 engages 1.54 specifi 1.57 command 1.96  attack 1% blame 11% interrupted 9%
+  2000s      n  820 mean 1.81  low(<1)   6%  answers 1.98 gives_r 1.79 uses_ev 1.83 engages 1.48 specifi 1.74 command 2.03  attack 1% blame 10% interrupted 9%
+  2010s      n  566 mean 1.85  low(<1)   4%  answers 2.01 gives_r 1.84 uses_ev 1.85 engages 1.48 specifi 1.83 command 2.08  attack 0% blame 10% interrupted 18%
+  2020s      n  414 mean 1.69  low(<1)  10%  answers 1.84 gives_r 1.65 uses_ev 1.84 engages 1.12 specifi 1.73 command 1.94  attack 6% blame 30% interrupted 26%
+
+type = reply, by decade
+  1950s      n  187 mean 2.12  low(<1)   4%  answers 2.29 gives_r 2.37 uses_ev 1.90 engages 2.12 specifi 1.73 command 2.32  attack 2% blame 8% interrupted 3%
+  1960s      n  196 mean 1.96  low(<1)   4%  answers 2.21 gives_r 2.14 uses_ev 1.73 engages 2.00 specifi 1.54 command 2.15  attack 3% blame 8% interrupted 3%
+  1970s      n  217 mean 1.92  low(<1)   5%  answers 2.13 gives_r 2.12 uses_ev 1.74 engages 1.90 specifi 1.53 command 2.13  attack 5% blame 14% interrupted 4%
+  1980s      n  223 mean 1.96  low(<1)   4%  answers 2.09 gives_r 2.07 uses_ev 1.87 engages 1.88 specifi 1.71 command 2.15  attack 3% blame 12% interrupted 9%
+  1990s      n  168 mean 1.87  low(<1)   5%  answers 1.99 gives_r 2.03 uses_ev 1.70 engages 1.81 specifi 1.65 command 2.05  attack 2% blame 17% interrupted 10%
+  2000s      n  263 mean 1.99  low(<1)   5%  answers 2.03 gives_r 1.99 uses_ev 2.02 engages 1.84 specifi 1.84 command 2.19  attack 2% blame 20% interrupted 11%
+  2010s      n  194 mean 2.03  low(<1)   3%  answers 2.10 gives_r 2.05 uses_ev 1.97 engages 1.82 specifi 2.02 command 2.22  attack 1% blame 11% interrupted 18%
+  2020s      n  105 mean 1.95  low(<1)   8%  answers 1.99 gives_r 1.96 uses_ev 2.04 engages 1.57 specifi 1.96 command 2.15  attack 14% blame 55% interrupted 36%
+
+type = supplementary, by decade
+  1950s      n   60 mean 1.66  low(<1)  10%  answers 2.12 gives_r 1.77 uses_ev 1.63 engages 1.20 specifi 1.32 command 1.92  attack 0% blame 0% interrupted 2%
+  1960s      n  159 mean 1.61  low(<1)  10%  answers 1.97 gives_r 1.75 uses_ev 1.40 engages 1.45 specifi 1.35 command 1.76  attack 1% blame 1% interrupted 1%
+  1970s      n  179 mean 1.72  low(<1)   6%  answers 2.06 gives_r 1.77 uses_ev 1.65 engages 1.44 specifi 1.50 command 1.92  attack 2% blame 7% interrupted 4%
+  1980s      n  171 mean 1.80  low(<1)   4%  answers 2.07 gives_r 1.82 uses_ev 1.78 engages 1.50 specifi 1.60 command 2.05  attack 2% blame 7% interrupted 4%
+  1990s      n  285 mean 1.72  low(<1)   8%  answers 1.95 gives_r 1.78 uses_ev 1.68 engages 1.38 specifi 1.57 command 1.95  attack 0% blame 6% interrupted 5%
+  2000s      n  520 mean 1.75  low(<1)   4%  answers 1.98 gives_r 1.73 uses_ev 1.77 engages 1.32 specifi 1.73 command 1.98  attack 0% blame 5% interrupted 6%
+  2010s      n  325 mean 1.80  low(<1)   2%  answers 2.01 gives_r 1.78 uses_ev 1.84 engages 1.30 specifi 1.84 command 2.07  attack 0% blame 6% interrupted 10%
+  2020s      n  271 mean 1.70  low(<1)   4%  answers 1.88 gives_r 1.63 uses_ev 1.87 engages 1.01 specifi 1.83 command 2.00  attack 0% blame 14% interrupted 14%
+
+type = exchange, by decade
+  1950s      n   12 mean 1.81  low(<1)   8%  answers 2.25 gives_r 1.92 uses_ev 1.50 engages 1.75 specifi 1.25 command 2.17  attack 0% blame 8% interrupted 17%
+  1960s      n   29 mean 1.45  low(<1)  24%  answers 1.86 gives_r 1.72 uses_ev 1.07 engages 1.41 specifi 1.03 command 1.62  attack 10% blame 10% interrupted 45%
+  1970s      n   29 mean 1.42  low(<1)  21%  answers 1.66 gives_r 1.69 uses_ev 1.21 engages 1.48 specifi 0.83 command 1.66  attack 3% blame 14% interrupted 45%
+  1980s      n   34 mean 1.37  low(<1)  29%  answers 1.76 gives_r 1.53 uses_ev 1.21 engages 1.44 specifi 0.74 command 1.53  attack 21% blame 24% interrupted 65%
+  1990s      n   29 mean 1.32  low(<1)  21%  answers 1.62 gives_r 1.41 uses_ev 0.97 engages 1.45 specifi 1.07 command 1.41  attack 10% blame 24% interrupted 48%
+  2000s      n   37 mean 1.34  low(<1)  35%  answers 1.68 gives_r 1.32 uses_ev 1.19 engages 1.27 specifi 1.03 command 1.54  attack 3% blame 11% interrupted 41%
+  2010s      n   47 mean 1.39  low(<1)  19%  answers 1.64 gives_r 1.43 uses_ev 1.40 engages 1.36 specifi 0.98 command 1.55  attack 0% blame 26% interrupted 74%
+  2020s      n   38 mean 0.87  low(<1)  61%  answers 1.11 gives_r 0.97 uses_ev 1.08 engages 0.66 specifi 0.42 command 0.97  attack 26% blame 79% interrupted 84%
+
+type = prepared, by decade
+  1950s      n   31 mean 2.44  low(<1)   0%  gives_r 2.35 uses_ev 2.48 specifi 2.32 command 2.61  attack 0% blame 6% interrupted 0%
+  1960s      n   32 mean 2.33  low(<1)   0%  gives_r 2.12 uses_ev 2.53 engages 2.00 specifi 2.22 command 2.47  attack 0% blame 3% interrupted 0%
+  1970s      n   36 mean 2.20  low(<1)   3%  gives_r 2.06 uses_ev 2.14 specifi 2.19 command 2.42  attack 0% blame 0% interrupted 3%
+  1980s      n   65 mean 2.16  low(<1)   2%  gives_r 1.94 uses_ev 2.35 specifi 2.06 command 2.28  attack 2% blame 5% interrupted 5%
+  1990s      n   51 mean 2.12  low(<1)   4%  gives_r 1.90 uses_ev 2.33 specifi 1.96 command 2.27  attack 0% blame 4% interrupted 0%
+  2000s      n   73 mean 2.10  low(<1)   5%  gives_r 1.95 uses_ev 2.14 specifi 2.11 command 2.21  attack 0% blame 3% interrupted 4%
+  2010s      n   65 mean 1.95  low(<1)  11%  gives_r 1.97 uses_ev 2.00 specifi 1.77 command 2.08  attack 0% blame 9% interrupted 5%
+  2020s      n   39 mean 1.82  low(<1)  15%  gives_r 1.62 uses_ev 2.00 specifi 1.77 command 1.90  attack 3% blame 10% interrupted 26%
+
+unscripted, 150-300 words, by decade
+  1950s      n  122 mean 1.69  low(<1)  10%  answers 2.03 gives_r 1.86 uses_ev 1.54 engages 1.50 specifi 1.29 command 1.89  attack 1% blame 7% interrupted 5%
+  1960s      n  247 mean 1.59  low(<1)  12%  answers 1.98 gives_r 1.75 uses_ev 1.28 engages 1.53 specifi 1.29 command 1.74  attack 3% blame 4% interrupted 5%
+  1970s      n  254 mean 1.62  low(<1)   9%  answers 1.96 gives_r 1.74 uses_ev 1.45 engages 1.46 specifi 1.29 command 1.80  attack 4% blame 9% interrupted 8%
+  1980s      n  246 mean 1.63  low(<1)  10%  answers 1.92 gives_r 1.74 uses_ev 1.48 engages 1.44 specifi 1.35 command 1.84  attack 5% blame 10% interrupted 14%
+  1990s      n  286 mean 1.58  low(<1)  11%  answers 1.84 gives_r 1.66 uses_ev 1.46 engages 1.36 specifi 1.37 command 1.79  attack 1% blame 10% interrupted 10%
+  2000s      n  463 mean 1.63  low(<1)   8%  answers 1.89 gives_r 1.64 uses_ev 1.59 engages 1.29 specifi 1.55 command 1.84  attack 0% blame 6% interrupted 10%
+  2010s      n  295 mean 1.68  low(<1)   5%  answers 1.92 gives_r 1.69 uses_ev 1.67 engages 1.27 specifi 1.63 command 1.91  attack 0% blame 7% interrupted 14%
+  2020s      n  220 mean 1.50  low(<1)  12%  answers 1.72 gives_r 1.48 uses_ev 1.55 engages 1.00 specifi 1.51 command 1.73  attack 2% blame 17% interrupted 23%
+
+unscripted, 300-700 words, by decade
+  1950s      n   85 mean 2.12  low(<1)   2%  answers 2.36 gives_r 2.33 uses_ev 1.94 engages 2.04 specifi 1.72 command 2.35  attack 2% blame 5% interrupted 2%
+  1960s      n   89 mean 1.94  low(<1)   2%  answers 2.21 gives_r 2.17 uses_ev 1.81 engages 1.90 specifi 1.45 command 2.08  attack 0% blame 6% interrupted 8%
+  1970s      n  114 mean 1.96  low(<1)   2%  answers 2.12 gives_r 2.15 uses_ev 1.84 engages 1.86 specifi 1.62 command 2.18  attack 4% blame 11% interrupted 7%
+  1980s      n  107 mean 2.06  low(<1)   1%  answers 2.19 gives_r 2.06 uses_ev 2.13 engages 1.95 specifi 1.79 command 2.27  attack 2% blame 10% interrupted 7%
+  1990s      n  138 mean 1.89  low(<1)   4%  answers 2.04 gives_r 2.01 uses_ev 1.77 engages 1.67 specifi 1.75 command 2.08  attack 1% blame 8% interrupted 7%
+  2000s      n  216 mean 1.88  low(<1)   4%  answers 2.04 gives_r 1.84 uses_ev 1.95 engages 1.52 specifi 1.81 command 2.13  attack 1% blame 11% interrupted 10%
+  2010s      n  183 mean 1.93  low(<1)   2%  answers 2.06 gives_r 1.91 uses_ev 1.90 engages 1.61 specifi 1.91 command 2.17  attack 1% blame 11% interrupted 25%
+  2020s      n  118 mean 1.77  low(<1)   9%  answers 1.92 gives_r 1.69 uses_ev 2.03 engages 1.04 specifi 1.88 command 2.05  attack 7% blame 29% interrupted 25%
+
+unscripted, 700-1000000 words, by decade
+  1950s      n   52 mean 2.54  low(<1)   0%  answers 2.58 gives_r 2.85 uses_ev 2.27 engages 2.58 specifi 2.21 command 2.77  attack 2% blame 8% interrupted 2%
+  1960s      n   48 mean 2.44  low(<1)   0%  answers 2.40 gives_r 2.56 uses_ev 2.42 engages 2.44 specifi 2.06 command 2.75  attack 4% blame 12% interrupted 4%
+  1970s      n   57 mean 2.32  low(<1)   2%  answers 2.42 gives_r 2.47 uses_ev 2.28 engages 2.25 specifi 1.93 command 2.58  attack 4% blame 18% interrupted 4%
+  1980s      n   75 mean 2.29  low(<1)   1%  answers 2.33 gives_r 2.36 uses_ev 2.29 engages 2.16 specifi 2.09 command 2.49  attack 3% blame 15% interrupted 8%
+  1990s      n   58 mean 2.25  low(<1)   0%  answers 2.21 gives_r 2.33 uses_ev 2.28 engages 2.09 specifi 2.12 command 2.47  attack 5% blame 22% interrupted 7%
+  2000s      n  141 mean 2.27  low(<1)   1%  answers 2.21 gives_r 2.24 uses_ev 2.42 engages 2.06 specifi 2.23 command 2.49  attack 1% blame 23% interrupted 8%
+  2010s      n   88 mean 2.24  low(<1)   2%  answers 2.20 gives_r 2.19 uses_ev 2.32 engages 1.93 specifi 2.32 command 2.48  attack 0% blame 16% interrupted 15%
+  2020s      n   76 mean 2.12  low(<1)   4%  answers 2.07 gives_r 2.11 uses_ev 2.38 engages 1.61 specifi 2.16 command 2.41  attack 17% blame 70% interrupted 38%
+
+unscripted, by language
+  english    n 2822 mean 1.85  low(<1)   6%  answers 2.07 gives_r 1.94 uses_ev 1.76 engages 1.64 specifi 1.60 command 2.07  attack 2% blame 10% interrupted 9%
+  hindi      n  684 mean 1.66  low(<1)  10%  answers 1.83 gives_r 1.63 uses_ev 1.70 engages 1.24 specifi 1.71 command 1.85  attack 4% blame 17% interrupted 16%
+  mixed      n  272 mean 1.77  low(<1)   7%  answers 1.92 gives_r 1.70 uses_ev 1.85 engages 1.34 specifi 1.85 command 1.99  attack 2% blame 20% interrupted 25%
+
+unscripted English only, by decade
+  1950s      n  259 mean 2.00  low(<1)   5%  answers 2.25 gives_r 2.21 uses_ev 1.82 engages 1.89 specifi 1.61 command 2.22  attack 2% blame 6% interrupted 3%
+  1960s      n  384 mean 1.78  low(<1)   8%  answers 2.08 gives_r 1.95 uses_ev 1.54 engages 1.73 specifi 1.42 command 1.95  attack 3% blame 5% interrupted 5%
+  1970s      n  425 mean 1.81  low(<1)   6%  answers 2.07 gives_r 1.95 uses_ev 1.67 engages 1.68 specifi 1.47 command 2.01  attack 4% blame 11% interrupted 7%
+  1980s      n  428 mean 1.85  low(<1)   6%  answers 2.06 gives_r 1.93 uses_ev 1.79 engages 1.70 specifi 1.59 command 2.06  attack 4% blame 11% interrupted 11%
+  1990s      n  393 mean 1.77  low(<1)   7%  answers 1.95 gives_r 1.89 uses_ev 1.67 engages 1.56 specifi 1.56 command 1.99  attack 1% blame 10% interrupted 8%
+  2000s      n  472 mean 1.88  low(<1)   4%  answers 2.07 gives_r 1.87 uses_ev 1.90 engages 1.59 specifi 1.72 command 2.13  attack 1% blame 10% interrupted 8%
+  2010s      n  313 mean 1.92  low(<1)   3%  answers 2.08 gives_r 1.96 uses_ev 1.90 engages 1.58 specifi 1.82 command 2.18  attack 0% blame 7% interrupted 16%
+  2020s      n  148 mean 1.81  low(<1)   5%  answers 1.99 gives_r 1.80 uses_ev 1.90 engages 1.30 specifi 1.74 command 2.11  attack 2% blame 22% interrupted 20%
+
+OLS on unscripted turns: per-decade slope -0.004 (se 0.004); log-length 0.362; non-English -0.188 (se 0.020)

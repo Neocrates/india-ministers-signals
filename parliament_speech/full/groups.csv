@@ -1,0 +1,11 @@
+measure,group,ministers,mean_adjusted_score
+Highest degree,Secondary,10,-0.07
+Highest degree,Higher secondary,10,0.006
+Highest degree,Undergraduate (incomplete),15,-0.004
+Highest degree,Graduate,133,0.012
+Highest degree,Postgraduate,85,-0.03
+Highest degree,Doctorate,23,-0.012
+Career outside politics,None,108,-0.023
+Career outside politics,Modest,82,-0.005
+Career outside politics,Substantial,63,-0.03
+Career outside politics,Distinguished,35,0.082

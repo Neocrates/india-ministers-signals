@@ -1,0 +1,29 @@
+government,pm,start,end,n_ministers,n_known,pct_graduate_plus,pct_postgrad_plus,pct_doctorate,pct_below_graduate,n_below_secondary,n_secondary,n_higher_secondary,n_undergraduate_incomplete,n_graduate,n_postgraduate,n_doctorate,n_unknown,pct_law_degree,pct_bar_at_law,pct_foreign_educated,top_fields,pct_high_confidence
+Nehru (1947-52),Jawaharlal Nehru,1947-08-15,1952-04-15,23,21,81.0,28.6,14.3,19.0,1,0,0,3,11,3,3,2,42.9,19.0,33.3,Law 9; Unknown 4; Arts/Humanities 3; Social sciences/Economics 2,30.4
+Nehru I (1952-57),Jawaharlal Nehru,1952-04-15,1957-04-17,21,21,85.7,28.6,4.8,14.3,1,0,0,2,12,5,1,0,33.3,14.3,23.8,Law 8; Unknown 5; Arts/Humanities 3; Science 2,47.6
+Nehru II (1957-62),Jawaharlal Nehru,1957-04-17,1962-04-02,15,15,86.7,26.7,0.0,13.3,1,0,0,1,9,4,0,0,40.0,13.3,20.0,Law 7; Social sciences/Economics 2; Arts/Humanities 2; Unknown 2,46.7
+Nehru III (1962-64),Jawaharlal Nehru,1962-04-02,1964-05-27,24,24,91.7,29.2,8.3,8.3,1,0,0,1,15,5,2,0,33.3,16.7,25.0,Law 10; Arts/Humanities 6; Social sciences/Economics 3; Unknown 2,62.5
+Nanda acting (1964),Gulzarilal Nanda,1964-05-27,1964-06-09,13,13,92.3,30.8,0.0,7.7,1,0,0,0,8,4,0,0,46.2,15.4,23.1,Law 7; Arts/Humanities 3; Social sciences/Economics 2; Military 1,69.2
+Shastri (1964-66),Lal Bahadur Shastri,1964-06-09,1966-01-11,18,18,77.8,33.3,5.6,22.2,1,0,0,3,8,5,1,0,38.9,16.7,27.8,Law 8; Arts/Humanities 4; Social sciences/Economics 2; Unknown 2,66.7
+Nanda acting (1966),Gulzarilal Nanda,1966-01-11,1966-01-24,14,14,71.4,35.7,0.0,28.6,1,0,0,3,5,5,0,0,50.0,21.4,28.6,Law 7; Social sciences/Economics 2; Arts/Humanities 2; Unknown 2,71.4
+Indira I (1966-67),Indira Gandhi,1966-01-24,1967-03-13,16,15,80.0,26.7,0.0,20.0,0,0,0,3,8,4,0,1,53.3,20.0,20.0,Law 9; Arts/Humanities 2; Unknown 2; Social sciences/Economics 1,75.0
+Indira II (1967-71),Indira Gandhi,1967-03-13,1971-03-18,24,23,91.3,34.8,17.4,8.7,0,0,0,2,13,4,4,1,34.8,13.0,26.1,Law 10; Social sciences/Economics 4; Arts/Humanities 3; Unknown 2,70.8
+Indira III (1971-77),Indira Gandhi,1971-03-18,1977-03-24,32,28,96.4,32.1,10.7,3.6,0,0,0,1,18,6,3,4,57.1,17.9,21.4,Law 16; Arts/Humanities 6; Social sciences/Economics 2; Science 1,50.0
+Desai (1977-79),Morarji Desai,1977-03-24,1979-07-28,22,20,85.0,25.0,5.0,15.0,0,1,0,2,12,4,1,2,40.0,0.0,5.0,Arts/Humanities 5; Law 5; Unknown 4; Science 4,45.5
+Charan Singh (1979-80),Charan Singh,1979-07-28,1980-01-14,21,16,87.5,31.2,6.2,12.5,0,1,0,1,9,4,1,5,50.0,0.0,0.0,Law 7; Arts/Humanities 4; Unknown 2; Science 1,33.3
+Indira IV (1980-84),Indira Gandhi,1980-01-14,1984-10-31,25,24,87.5,25.0,4.2,12.5,0,1,0,2,15,5,1,1,58.3,0.0,0.0,Law 11; Arts/Humanities 6; Unknown 3; Social sciences/Economics 3,56.0
+Rajiv I (1984),Rajiv Gandhi,1984-10-31,1984-12-31,14,14,85.7,14.3,7.1,14.3,0,0,1,1,10,1,1,0,64.3,0.0,0.0,Law 8; Unknown 2; Arts/Humanities 2; Social sciences/Economics 1,64.3
+Rajiv II (1984-89),Rajiv Gandhi,1984-12-31,1989-12-02,32,31,83.9,32.3,3.2,16.1,0,1,2,2,16,9,1,1,54.8,3.2,3.2,Law 14; Unknown 8; Arts/Humanities 4; Social sciences/Economics 3,65.6
+V.P. Singh (1989-90),V. P. Singh,1989-12-02,1990-11-10,18,18,83.3,55.6,5.6,16.7,1,1,0,1,5,9,1,0,50.0,0.0,5.6,Unknown 6; Law 4; Arts/Humanities 3; Engineering/Technology 2,44.4
+Chandra Shekhar (1990-91),Chandra Shekhar,1990-11-10,1991-06-21,15,14,85.7,35.7,14.3,14.3,1,1,0,0,7,3,2,1,21.4,7.1,14.3,Social sciences/Economics 5; Arts/Humanities 4; Law 3; Unknown 2,66.7
+Narasimha Rao (1991-96),P. V. Narasimha Rao,1991-06-21,1996-05-16,28,26,80.8,26.9,11.5,19.2,0,2,2,1,14,4,3,2,34.6,3.8,11.5,Law 9; Arts/Humanities 5; Unknown 4; Social sciences/Economics 4,57.1
+Vajpayee I (1996),Atal Bihari Vajpayee,1996-05-16,1996-06-01,12,12,100.0,50.0,8.3,0.0,0,0,0,0,6,5,1,0,41.7,0.0,0.0,Law 4; Social sciences/Economics 3; Science 2; Military 1,91.7
+Deve Gowda (1996-97),H. D. Deve Gowda,1996-06-01,1997-04-21,21,21,85.7,42.9,4.8,14.3,0,1,1,1,9,8,1,0,42.9,0.0,9.5,Law 6; Unknown 5; Social sciences/Economics 4; Arts/Humanities 3,71.4
+Gujral (1997-98),I. K. Gujral,1997-04-21,1998-03-19,20,20,90.0,50.0,5.0,10.0,0,1,0,1,8,9,1,0,45.0,0.0,10.0,Law 6; Unknown 5; Social sciences/Economics 4; Arts/Humanities 4,70.0
+Vajpayee II (1998-99),Atal Bihari Vajpayee,1998-03-19,1999-10-13,25,25,96.0,48.0,16.0,4.0,0,1,0,0,12,8,4,0,44.0,0.0,0.0,Law 8; Social sciences/Economics 5; Unknown 4; Science 3,92.0
+Vajpayee III (1999-2004),Atal Bihari Vajpayee,1999-10-13,2004-05-22,47,47,85.1,42.6,10.6,14.9,1,4,2,0,20,15,5,0,36.2,0.0,6.4,Law 11; Unknown 9; Engineering/Technology 8; Social sciences/Economics 6,91.5
+Manmohan I (2004-09),Manmohan Singh,2004-05-22,2009-05-22,39,39,92.3,43.6,5.1,7.7,0,2,0,1,19,15,2,0,41.0,2.6,20.5,Law 10; Arts/Humanities 10; Social sciences/Economics 8; Commerce/Business 4,89.7
+Manmohan II (2009-14),Manmohan Singh,2009-05-22,2014-05-26,54,54,88.9,51.9,7.4,11.1,0,2,1,3,20,24,4,0,40.7,0.0,22.2,Law 15; Arts/Humanities 12; Social sciences/Economics 10; Commerce/Business 9,90.7
+Modi I (2014-19),Narendra Modi,2014-05-26,2019-05-30,33,33,78.8,27.3,3.0,21.2,1,2,2,2,17,8,1,0,39.4,0.0,0.0,Law 10; Arts/Humanities 6; Unknown 4; Commerce/Business 4,90.9
+Modi II (2019-24),Narendra Modi,2019-05-30,2024-06-09,40,40,85.0,42.5,10.0,15.0,0,1,3,2,17,13,4,0,22.5,0.0,5.0,Arts/Humanities 11; Social sciences/Economics 8; Law 7; Commerce/Business 5,92.5
+Modi III (2024-),Narendra Modi,2024-06-09,,31,31,83.9,45.2,9.7,16.1,0,1,2,2,12,11,3,0,19.4,0.0,9.7,Arts/Humanities 7; Social sciences/Economics 6; Law 5; Commerce/Business 4,96.8

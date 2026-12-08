@@ -1,0 +1,402 @@
+[
+ {
+  "house": "ls",
+  "date": "1959-02-19",
+  "file": "raw/ls_ia/1959-02-19_eparlib.nic.in.1551.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1953-03-19",
+  "file": "raw/ls_ia/1953-03-19_eparlib.nic.in.55524.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1952-07-15",
+  "file": "raw/ls_ia/1952-07-15_eparlib.nic.in.55454.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1959-03-12",
+  "file": "raw/ls_ia/1959-03-12_eparlib.nic.in.1692.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1953-08-10",
+  "file": "raw/ls_ia/1953-08-10_eparlib.nic.in.55564.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1954-09-01",
+  "file": "raw/ls_ia/1954-09-01_eparlib.nic.in.55642.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "1955-03-19",
+  "file": "raw/rs/1955-03-19_s009.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "1955-08-26",
+  "file": "raw/rs/1955-08-26_s010.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "1953-04-16",
+  "file": "raw/rs/1953-04-16_s003.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "1957-12-20",
+  "file": "raw/rs/1957-12-20_s019.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1966-04-27",
+  "file": "raw/ls_ia/1966-04-27_eparlib.nic.in.55571.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1962-05-25",
+  "file": "raw/ls_ia/1962-05-25_eparlib.nic.in.2867.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1961-08-18",
+  "file": "raw/ls_ia/1961-08-18_eparlib.nic.in.55237.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1969-05-05",
+  "file": "raw/ls_ia/1969-05-05_eparlib.nic.in.2507.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1967-07-14",
+  "file": "raw/ls_ia/1967-07-14_eparlib.nic.in.2376.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1967-11-24",
+  "file": "raw/ls_ia/1967-11-24_eparlib.nic.in.2402.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "1967-08-08",
+  "file": "raw/rs/1967-08-08_s061.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "1968-03-05",
+  "file": "raw/rs/1968-03-05_s063.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "1967-07-26",
+  "file": "raw/rs/1967-07-26_s061.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "1961-12-06",
+  "file": "raw/rs/1961-12-06_s036.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1978-02-23",
+  "file": "raw/ls_ia/1978-02-23_eparlib.nic.in.2228.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1974-03-28",
+  "file": "raw/ls_ia/1974-03-28_eparlib.nic.in.1926.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1973-03-14",
+  "file": "raw/ls_ia/1973-03-14_eparlib.nic.in.2106.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1971-11-17",
+  "file": "raw/ls_ia/1971-11-17_eparlib.nic.in.1995.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1975-05-06",
+  "file": "raw/ls_ia/1975-05-06_eparlib.nic.in.1155.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1972-11-23",
+  "file": "raw/ls_ia/1972-11-23_eparlib.nic.in.1066.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "1976-02-03",
+  "file": "raw/rs/1976-02-03_s094.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "1974-08-16",
+  "file": "raw/rs/1974-08-16_s089.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "1975-05-09",
+  "file": "raw/rs/1975-05-09_s092.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "1971-06-11",
+  "file": "raw/rs/1971-06-11_s076.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1987-08-04",
+  "file": "raw/ls_ia/1987-08-04_eparlib.nic.in.3855.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1984-08-24",
+  "file": "raw/ls_ia/1984-08-24_eparlib.nic.in.965.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1980-07-02",
+  "file": "raw/ls_ia/1980-07-02_eparlib.nic.in.2753.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1988-11-16",
+  "file": "raw/ls_ia/1988-11-16_eparlib.nic.in.2000.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1986-03-20",
+  "file": "raw/ls_ia/1986-03-20_eparlib.nic.in.1204.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1985-08-06",
+  "file": "raw/ls_ia/1985-08-06_eparlib.nic.in.1189.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "1980-06-27",
+  "file": "raw/rs/1980-06-27_s114.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "1985-08-28",
+  "file": "raw/rs/1985-08-28_s135.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "1980-01-24",
+  "file": "raw/rs/1980-01-24_s112.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "1987-03-18",
+  "file": "raw/rs/1987-03-18_s141.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1995-05-03",
+  "file": "raw/ls_ia/1995-05-03_eparlib.nic.in.3623.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1992-02-25",
+  "file": "raw/ls_ia/1992-02-25_eparlib.nic.in.3296.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1993-05-10",
+  "file": "raw/ls_ia/1993-05-10_eparlib.nic.in.3405.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1993-05-05",
+  "file": "raw/ls_ia/1993-05-05_eparlib.nic.in.2842.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1997-03-12",
+  "file": "raw/ls_ia/1997-03-12_eparlib.nic.in.3523.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "1992-12-08",
+  "file": "raw/ls_ia/1992-12-08_eparlib.nic.in.2820.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "1993-08-06",
+  "file": "raw/rs/1993-08-06_s168.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "1994-04-28",
+  "file": "raw/rs/1994-04-28_s170.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "1993-05-05",
+  "file": "raw/rs/1993-05-05_s167.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "1995-06-01",
+  "file": "raw/rs/1995-06-01_s173.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "2000-05-15",
+  "file": "raw/ls_ia/2000-05-15_eparlib.nic.in.759611.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "2000-11-21",
+  "file": "raw/ls_ia/2000-11-21_eparlib.nic.in.759442.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "2002-08-01",
+  "file": "raw/ls_ia/2002-08-01_eparlib.nic.in.759574.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "2001-03-07",
+  "file": "raw/ls_ia/2001-03-07_eparlib.nic.in.759619.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "2000-08-21",
+  "file": "raw/ls_ia/2000-08-21_eparlib.nic.in.759433.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "2001-11-28",
+  "file": "raw/ls_ia/2001-11-28_eparlib.nic.in.759607.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "2001-03-02",
+  "file": "raw/rs/2001-03-02_s192.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "2008-03-19",
+  "file": "raw/rs/2008-03-19_s213.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "2004-07-12",
+  "file": "raw/rs/2004-07-12_s202.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "2001-12-18",
+  "file": "raw/rs/2001-12-18_s194.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "2012-05-21",
+  "file": "raw/ls_ia/2012-05-21_eparlib.nic.in.758608.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "2016-11-18",
+  "file": "raw/ls_ia/2016-11-18_eparlib.nic.in.758941.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "2012-04-30",
+  "file": "raw/ls_ia/2012-04-30_eparlib.nic.in.758594.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "2017-02-09",
+  "file": "raw/ls_ia/2017-02-09_eparlib.nic.in.758965.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "2015-11-26",
+  "file": "raw/ls_ia/2015-11-26_eparlib.nic.in.758886.txt.gz"
+ },
+ {
+  "house": "ls",
+  "date": "2014-11-26",
+  "file": "raw/ls_ia/2014-11-26_eparlib.nic.in.758785.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "2019-02-04",
+  "file": "raw/rs/2019-02-04_s248.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "2010-08-09",
+  "file": "raw/rs/2010-08-09_s220.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "2010-12-08",
+  "file": "raw/rs/2010-12-08_s221.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "2018-03-22",
+  "file": "raw/rs/2018-03-22_s245.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "2020-03-04",
+  "file": "raw/rs/2020-03-04_s251.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "2024-12-12",
+  "file": "raw/rs/2024-12-12_s266.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "2024-02-08",
+  "file": "raw/rs/2024-02-08_s263.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "2021-03-25",
+  "file": "raw/rs/2021-03-25_s253.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "2021-02-11",
+  "file": "raw/rs/2021-02-11_s253.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "2026-03-11",
+  "file": "raw/rs/2026-03-11_s270.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "2020-02-01",
+  "file": "raw/rs/2020-02-01_s251.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "2022-03-30",
+  "file": "raw/rs/2022-03-30_s256.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "2025-12-01",
+  "file": "raw/rs/2025-12-01_s269.txt.gz"
+ },
+ {
+  "house": "rs",
+  "date": "2023-12-13",
+  "file": "raw/rs/2023-12-13_s262.txt.gz"
+ }
+]

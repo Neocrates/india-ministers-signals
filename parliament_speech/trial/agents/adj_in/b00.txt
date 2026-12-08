@@ -1,0 +1,177 @@
+##### t044
+TURN TYPE: exchange
+CONTEXT:
+Orissa, that is, Sambalpur. We have given a memorandum requesting the hon. Minister to extend it to Titlagarh.
+The South Eastern Railway Manager has given a teport that they have to set up infrastructure first in
+Titlagarh and that It will cost Rs. 20 lakhs only. So my request to the hon. Minister is that this train
+should cover Titlagarh and Raigarh so that minimum five or six backward districts of Orissa will be covered.
+The Railway Minister has declared one DMU. It runs from Katabandi to Ralpur. it has already been announced by
+the hon. Railway Minister but | am sorry to say that it runs from Raipur to Khariaroad but not to Katabandi.
+So one station has been left and it comes under my constituency. My request to the hon. Minister is that he
+should keep his words and that the DMU should be extended from Khariaroad to Katabandi. The Hon. Minister also
+assured to start a train from Titlagarh to Jarsiguda but till today we have not received any information. |
+would also like to tell you something about the passenger train which runs from Raipur to Waltair and
+Titlagarh to Jarsiguda. । was once travelling in ॥| Tier passenger train from my village. | could not get a
+seat in the compartment because it was all packed with firewood. The Conductor came and requested me to sit
+lrthe First Class Compartment but | insisted on travelling in the same compartment only. It was full of
+firewood and | must tell you that if it goes on like this the whole deep forest of western Orissa will be
+finished. So the Raitway Police should take care of this to protect the environment. It is a very important
+point. The Sambalpur division covers more than 00 kilometers, but in that division my constituency covers 96
+kilometers as most of the areas of Sambalpur division come under my constituency. When they are going to give
+employment to people, | would request that the first preference should be given to the local people so that
+they can earn their livelihood.
+
+TURN:
+| have a request to make. You just now mentioned about the firewood being carried in the train. This matter
+need not wait for Budget. This matter should be taken up at any time. You can come to the Department or tell
+the local officers. You can even come to me. You are telling me this today, | do not know sipce when it is
+going on. [NAME] - Sir, two-three years back we have given a memorandum regarding this. | have also brought it
+to the notice of the Superintendent of Railways and the General Manager. We have not received any information
+in this regard from the Railway Department. No doubt it is a small MAY 3, 4996 Discussion on Railway Budget
+264 matter. But It is a very serious matter concerning environment. That is why | raised this point. Within
+five minutes | cannot express all my views on the Railway Budget. So, | was compelled to disclose all these
+things. Nawapara is a new district. Sir, you cannot see the condition of the railway stations and the railway
+lings from Loisingha to Titlagarh and from -Titlagarh to Nawapara. The railway stations should be maintained
+by renovation. Also the double tailway lines from Raigarh to Raipur and from Titlagarh to Jharsuguda should be
+established. | would like to make one point about the Sambalpur Railway Division. Those who are getting
+employment in the Sambalpur Railway Division are from only one District. In the name of backward district, in
+the name of the people of the western part of Orissa, the people from one backward district should not get the
+benefit. The people from all the backward districts should get the benefit in this Division. Sir, | know that
+you have done maximum things for the country through the Railway Budget. This time also you have done very
+good things for the people of the country and particularly for the backward districts of this country.
+Specially | must congratulate you for having given a good look to the backward district of Orissa, that is,
+western part of Orissa. With these words, | whole-heartedly extend my support to the Railway Budget.
+
+
+READER A: {"id": "t044", "scorable": false, "answers_the_point": null, "gives_reasons": null, "uses_evidence": null, "engages_other_side": null, "specific_policy": null, "command_of_subject": null, "personal_attack": false, "blames_others": false, "heavily_interrupted": false, "reason": "Minister's part is two sentences inviting the member to approach him; the rest is a member's speech run together, so it cannot be separated."}
+READER B: {"id": "t044", "scorable": true, "answers_the_point": 1, "gives_reasons": 1, "uses_evidence": 0, "engages_other_side": 1, "specific_policy": 0, "command_of_subject": 0, "personal_attack": false, "blames_others": false, "heavily_interrupted": false, "reason": "Minister only asks member to raise firewood matter promptly; rest is the member's speech; no substantive reply."}
+
+##### t118
+TURN TYPE: prepared
+CONTEXT:
+[NAME] (Sambhal): Hon'ble Speaker, Sir, | want to raise an important and serious issue which is related to 984
+riot affected Sikh brethren of Kanpur, 6 years have passed since those incidents. The [NAME] Commission
+constituted in this regard had submitted its report a long back...(interruptions) [English] MR. SPEAKER: You
+can raise this matter in the Zero Hour, not in the Question Hour. | [Translation] [NAME]: A promise was made
+to give Rs. 50,000 for education and marriage of the children of the deceased alongwith a
+package...(/nterruptions) [English] MR. SPEAKER: This matter has been raised many times in the House. We
+cannot suepend the Queetion Hour. Please understand. [Translation] SHAI [NAME]: The Judgement in respect of
+grant of package was given by the Lucknow Bench of the Allahabad High Court. The High Court had expressed
+dissatisfaction and annoyance in this regard but the State Government of Uttar Pradesh is not complying with
+the orders of the High Court. What should be done in this regard. MR. SPEAKER: You please raise it during the
+Zero Hour. [NAME]: | should be given first priority to raise this issue during Zero Hour. {English} MR.
+SPEAKER: All right. (2. No. 684. ORAL ANSWERS TO QUESTIONS [Engush] LPG Connections *68i. [NAME]: [NAME]: Will
+the Minister of PETROLEUM AND NATURAL GAS be pleased to state: (a) whether the Government have a pian to
+release one crore LPG connections during the current financial yess, (b) if 90, the details thereol, State-
+wise; (c) the total number of LPG agencies awaiting clearance in the courftry, State-wise; and (d) the
+specific steps being taken to clear the backlog?
+
+TURN:
+(a) to (d) A statement is laid on the Table of the House. Statement (a) and (b) Yes, Sir. Government have a
+pian to release i crore LPG (domestic) connections during calender year [YEAR] which will liquidate the
+waiting fist registered with LPG distributors of Public Sector Oil Companies as on .2.990. State-wise details
+of LPG. (domestic) connections to be released against the waiting fist during the year [YEAR] are given in
+Annexure-l. (c) and (d) The total number of LPG agencies awaiting clearance in the country, State-wise is
+given in Annexure-il. Locations found feasible are included in the Marketing Plan and advertised by the Cii
+Companies trom time to time for selection of distributore through the Dealer Selection Board (DSB). The 0888
+which were functioning earlier have been dissolved and new Boards are being constituted. # ॥ 3 Oral Answers
+State-wise Details of Pending Waiting List Annexure-/ Waiting List as on .2.999 States Andhra Pradesh 994278
+Arunachal Pradesh 767 Assam 32995 Bihar 482377 Delhi 0 Goa 4009 Gujarat 494208 Haryana 25783 Himachal Pradesh
+0 Jammu & Kashmir 0 Kamataka 43798 Kerala 862785 Madhya Pradesh §52324 Maharashtra 837248 Manipur 5755
+Meghalaya 434 Mizoram 28i7 Nagaland 743 Orissa 78282 Punjab 699424 Rajasthan 584270 Sikkim 0 Tamilnadu 492428
+Tripura 755 Uttar Pradesh 37580 West Bengal 54538 State Total , 93:3508 Union Territories Andaman & Nicober
+2828 Chandigarh 0 Dadra & Nagar Haveli 0 Daman & Diu 0 Lakshadweep 0 Pondicherry 0 Toal I2628 , All india
+9926336 MAY 5, [YEAR] to Questions 4 Annexure-Il State-wise Position of Distributorships awaiting Clearance as
+on .4.[YEAR] (Provisional) States No. of Distributorships Awaiting Clearance (Provisional) Andhra Pradesh 97
+Arunachal Pradesh 7 Assam 59 Bihar 90 Delhi 5 Goa 28 Gujarat 63 Haryana 78 Himachal Pradesh 23 Jammu & Kashmir
+6 Karnataka 06 Kerala 2 Madhya Pradesh 333 Maharashtra 305 Manipur 7 Meghalaya 7 Mizoram 6 Nagaland 6 Orisea
+63 Punjab 98 Rajasthan 5! Sikkim 0 Tamil Nadu 93 Tripura 2 Uttar Pradesh 568 West Bengal 3 Union Territories
+Andaman & Nicobar 6 Chandigarh 5 Dadra & Nagar Haveli 0 Daman & Diu 0 Lakshadweep 0 Pondicherry 3 5 Oral
+Answers
+
+
+READER A: {"id": "t118", "scorable": true, "answers_the_point": null, "gives_reasons": 0, "uses_evidence": 2, "engages_other_side": null, "specific_policy": 2, "command_of_subject": 1, "personal_attack": false, "blames_others": false, "heavily_interrupted": false, "reason": "Written reply states a plan for one crore LPG connections and attaches state-wise tables; no reasoning or explanation of mechanism beyond dealer boards."}
+READER B: {"id": "t118", "scorable": false, "answers_the_point": null, "gives_reasons": null, "uses_evidence": null, "engages_other_side": null, "specific_policy": null, "command_of_subject": null, "personal_attack": false, "blames_others": false, "heavily_interrupted": false, "reason": "Written statement that is mostly state-wise tables; not a minister speaking."}
+
+##### t198
+TURN TYPE: supplementary
+CONTEXT:
+has been sought ° o- ~ & 7 Oral Answers MARCH by Indian industrialists ? Is it not wise for the country to
+develop its own indigenous technology ?. Let him give us some types of cases where foreign technology is still
+wanted by our country. al [NAME]: Mainly in the area of machine-building for instance where we get foreign
+collaboration because we have not developed indigenous technology. Also in chemical industries, we do have a
+large number of collaborations. Various metal- lurgical industries are also there. We have foreign
+collaboration for miachinetools We are trying to develop our own scientific and technological capabilities so
+that in fu- ture we are dependent upon foreign colla- boration toa lesser and lesser extent and more and more
+on indigenous technology which will be made available within the country. Extending our Technical know-how to
+check Foreign Countries *323. [NAME] : Will the Minister of SCIENCE AND TECH- NOLOGY be pleased to state: (a)
+whether the United Nations Indus. trial Development Organisation has given assurance to: give full cooperation
+in a prog- ramme to develop Industrial Technological capacity in India ; (6) whether the said programme also
+envisages making available our industrial and technical knowhow to other develop- ing countries on agreed
+terms ; and (c) whether under this. programme we have been able to extend our know-how to same countries, if
+so, the names of the countries ? THE MINISTER OF INDUSTRIAL DEVELOPMENT AND SCIENCE AND TECHNOLOGY (SHRI C.
+SUBRAMAN- TAM) (a) A note on understanding between the Government of India and United Nations Industrial
+Development Organi- Oral Answers 8 sation (UNIDO) concerning the programm: of co-operation in industrial
+technology was signed during the International Seminar on. «* Technology Transfer ” held at New Delhi from
+December 11, [YEAR] to Decem- ber 13, [YEAR]. 14, [YEAR] (b) Yes, Sir. (c) Details of the programme are under
+correspondence with UNIDO. [NAME]: May I know from the hon. Minister whether the Go- vernment is prepared to
+give a glimpse or an. Inkling of the programmes under corr2s- pondence ?
+
+TURN:
+This is with reference to transfer of Indian technology on other developing countries. It is with reference to
+this thing that correspondence: is going on. This is with particular re- ference to find out as toin what
+technology they will be interested so that on the basis we can have exchange of visits between the two
+countries and so on, so that we may be able to arrive at the broad details where the transfer of -technology
+from India to other developing countries can take place: मध्य प्रदेश में सरकारी क्षेत्र के श्रन्तर्गत कारखानों
+की. स्थापना *324. [NAME] क्या श्रौद्योगिक विकास मंत्री यह बताने की कृपा करेंगे कि : (क) क्या मध्य प्रदेश में
+सरकारी क्षेत्र के भ्रन्तमत [YEAR] में कुछ कारखाने लगाने की सरकार की कोई योजना है; और (ख) यदि हां, तो रूप रेखा
+क्‍या है? उसकी मोटी 9 THE DEPUTY MINISTER IN THE MINISTRY OF INDUSTRIAL DEVE. LOPMENT (SHRI [NAME]): (a) and
+(b). There is no proposal to setup any new industrial undertaking in the Central Public Sector in Madhya
+Pradesh during [YEAR], it [NAME] : क्‍या यह सच है कि 9-8-72 को एक प्रश्न के उत्तर में vat महोदय ने यह जवाब
+fear etfs मध्य प्रदेश के प्रन्दर are में सीमेन्ट की फैक्ट्री खोलने का शासन विचार कर रहा है। HT [YEAR] WR 74 के
+वर्ष की अ्रवधि इस के ऊपर विचार करने के लिए पर्याव्त नहीं होगी ? कितने or wi लगेंगे शासन को इस पर विन्नार करने
+में ?
+
+
+READER A: {"id": "t198", "scorable": false, "answers_the_point": null, "gives_reasons": null, "uses_evidence": null, "engages_other_side": null, "specific_policy": null, "command_of_subject": null, "personal_attack": false, "blames_others": false, "heavily_interrupted": false, "reason": "Minister's short reply is followed by unrelated printed questions and answers from other items; minister's part cannot be separated."}
+READER B: {"id": "t198", "scorable": true, "answers_the_point": 1, "gives_reasons": 1, "uses_evidence": 0, "engages_other_side": 0, "specific_policy": 1, "command_of_subject": 1, "personal_attack": false, "blames_others": false, "heavily_interrupted": false, "reason": "Vague on correspondence with other countries; exchange of visits only; the second Hindi question is not answered in the turn."}
+
+##### t263
+TURN TYPE: reply
+CONTEXT:
+think that he can circumvent the rules or he can go against the rules is, to my mind, an idea which does not
+add either to the stature or to the prestige of any Member of this or of any other Parliamentary House, it
+anything, it derogates from our pres tige and we will stand exposed in the eyes of the people of the world
+that these makers of laws and rules, wheft it comes to the application of those rules and laws to themselves,
+a*e making out these excuses on one ground or another to get out of those rules. When that Parliamentary Com
+mittee cancelled that allotment and reallotted it to four other Members of this House ..........
+(Interruption.) (Interruption by [NAME].) MK. order. DEPUTY CHAIRMAN: Order, , [NAME]: I Sir, that the
+interrupting Member am sure, MR. DEPUTY CHAIRMAN: It necessary to go into the details. H not [NAME]: I won't,
+Sir. Therefore, Sir, it was a question as to whether the prestige of those-four members or these two members'
+should be upheld and if a body that was competent to decide took a decision, then in all fairness that
+decision ought to have been followed, rather than a show of that should have been made by staging walk-outs or
+raising 3125 Appropriation [ COUNCIL ] (No. 3) Bill, [YEAR] 3126 [[NAME].] this point in season [NAME]: But,
+Sir,... and out of season. Therefore, Sir, without MR. DEPUTY CHAIRMAN: I am sorry. labouring that point
+further I would leave it at that for this Council to decide as to whether the [NAME], please do not disturb.
+discharge of the functions of the Ministry, [NAME]: But the onerous and unpleasant though they are, hon.
+Minister is saying that ................. could be really evaded and a policy of drift ought to have been
+followed or whether in a MR. DEPUTY CHAIRMAN: He is reading clear and decisive manner some action ought to
+from the speech. have been taken. The answer could be only
+
+TURN:
+This is what one, that is that the action that was taken was the only possible action and if it were not a
+[NAME] said: "With all their prestige Member of the Opposition, perhaps eviction they have been able to throw
+out A. K. would have come much earlier. Every pos- Gopalan from No. 1 sible opportunity was given to them and
+Windsor Place .......... ". As I was saying, when it could not be straightened by any other Sir, it is
+difficult to imagine how a man sitting method, then only recourse to that method in Moscow could be thrown out
+and if I have was resorted to. made a wrong statement I am prepared to correct it. But I thought the laws of
+Then, again, Sir, I fail to understand why the Gravitation and Science applied to all name of [NAME], the
+Leader of the [NAME] in the Lower House should Parties—whether it is the [NAME] or have been brought in this
+matter of ^victipn. any other Party. Sir, I have finished, because I could not imagine how a gentleman sitting
+no other point besides inis was raised and I in Moscow in Russia could be leave it to the hon. Members of this
+Council to evicted here; because he was in Russia decide whether all the strong words used when this eviction
+took place and Mr. against this Ministry were at all justified. [NAME] was pleased in his speech to say
+
+
+READER A: {"id": "t263", "scorable": false, "answers_the_point": null, "gives_reasons": null, "uses_evidence": null, "engages_other_side": null, "specific_policy": null, "command_of_subject": null, "personal_attack": false, "blames_others": false, "heavily_interrupted": false, "reason": "Text is two interleaved columns with interjections; the minister's sentences cannot be reliably separated."}
+READER B: {"id": "t263", "scorable": true, "answers_the_point": 2, "gives_reasons": 1, "uses_evidence": 1, "engages_other_side": 1, "specific_policy": 0, "command_of_subject": 1, "personal_attack": false, "blames_others": false, "heavily_interrupted": true, "reason": "Defends eviction as the only possible action, with thin reasoning and mocking of the member; text is garbled by column mixing and interruptions."}
